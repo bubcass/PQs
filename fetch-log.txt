@@ -1,24 +1,8 @@
-🕓 PQ fetch started at Wed Dec  2 23:39:26 UTC 2026
+🕓 PQ fetch started at Fri Dec  4 02:45:26 UTC 2026
 Mode: daily
-End date (UTC): 2026-12-01
+End date (UTC): 2026-12-03
 Rolling window days: 30
-Refreshing range: 2026-11-02 → 2026-12-01
-📅 Fetching: 2026-11-02 (year 2026)
-✅ 2026-11-02 complete — no more results after page 0
-💾 Wrote data/PQs_paginated/2026/day_2026-11-02.json
-🕒 Sleeping 3s...
-📅 Fetching: 2026-11-03 (year 2026)
-✅ Page 0 for 2026-11-03 OK — 300 results
-✅ Page 1 for 2026-11-03 OK — 300 results
-✅ Page 2 for 2026-11-03 OK — 300 results
-✅ Page 3 for 2026-11-03 OK — 300 results
-✅ Page 4 for 2026-11-03 OK — 300 results
-✅ Page 5 for 2026-11-03 OK — 300 results
-✅ Page 6 for 2026-11-03 OK — 300 results
-✅ Page 7 for 2026-11-03 OK — 170 results
-✅ 2026-11-03 complete — no more results after page 8
-💾 Wrote data/PQs_paginated/2026/day_2026-11-03.json
-🕒 Sleeping 3s...
+Refreshing range: 2026-11-04 → 2026-12-03
 📅 Fetching: 2026-11-04 (year 2026)
 ✅ Page 0 for 2026-11-04 OK — 168 results
 ✅ 2026-11-04 complete — no more results after page 1
@@ -152,9 +136,20 @@ Refreshing range: 2026-11-02 → 2026-12-01
 💾 Wrote data/PQs_paginated/2026/day_2026-11-30.json
 🕒 Sleeping 3s...
 📅 Fetching: 2026-12-01 (year 2026)
-✅ Page 0 for 2026-12-01 OK — 52 results
-✅ 2026-12-01 complete — no more results after page 1
+✅ Page 0 for 2026-12-01 OK — 300 results
+✅ Page 1 for 2026-12-01 OK — 300 results
+✅ Page 2 for 2026-12-01 OK — 275 results
+✅ 2026-12-01 complete — no more results after page 3
 💾 Wrote data/PQs_paginated/2026/day_2026-12-01.json
 🕒 Sleeping 3s...
+📅 Fetching: 2026-12-02 (year 2026)
+✅ 2026-12-02 complete — no more results after page 0
+💾 Wrote data/PQs_paginated/2026/day_2026-12-02.json
+🕒 Sleeping 3s...
+📅 Fetching: 2026-12-03 (year 2026)
+✅ Page 0 for 2026-12-03 OK — 34 results
+✅ 2026-12-03 complete — no more results after page 1
+💾 Wrote data/PQs_paginated/2026/day_2026-12-03.json
+🕒 Sleeping 3s...
 🚀 Merging year 2026...
-✅ PQ fetch completed at Wed Dec  2 23:44:21 UTC 2026
+✅ PQ fetch completed at Fri Dec  4 02:49:47 UTC 2026

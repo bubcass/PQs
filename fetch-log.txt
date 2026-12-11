@@ -1,16 +1,8 @@
-🕓 PQ fetch started at Thu Dec 10 16:13:32 UTC 2026
+🕓 PQ fetch started at Fri Dec 11 17:27:15 UTC 2026
 Mode: daily
-End date (UTC): 2026-12-09
+End date (UTC): 2026-12-10
 Rolling window days: 30
-Refreshing range: 2026-11-10 → 2026-12-09
-📅 Fetching: 2026-11-10 (year 2026)
-✅ Page 0 for 2026-11-10 OK — 300 results
-✅ Page 1 for 2026-11-10 OK — 300 results
-✅ Page 2 for 2026-11-10 OK — 300 results
-✅ Page 3 for 2026-11-10 OK — 121 results
-✅ 2026-11-10 complete — no more results after page 4
-💾 Wrote data/PQs_paginated/2026/day_2026-11-10.json
-🕒 Sleeping 3s...
+Refreshing range: 2026-11-11 → 2026-12-10
 📅 Fetching: 2026-11-11 (year 2026)
 ✅ Page 0 for 2026-11-11 OK — 271 results
 ✅ 2026-11-11 complete — no more results after page 1
@@ -146,13 +138,21 @@ Refreshing range: 2026-11-10 → 2026-12-09
 🕒 Sleeping 3s...
 📅 Fetching: 2026-12-08 (year 2026)
 ✅ Page 0 for 2026-12-08 OK — 300 results
-✅ Page 1 for 2026-12-08 OK — 193 results
-✅ 2026-12-08 complete — no more results after page 2
+✅ Page 1 for 2026-12-08 OK — 300 results
+✅ Page 2 for 2026-12-08 OK — 300 results
+✅ Page 3 for 2026-12-08 OK — 131 results
+✅ 2026-12-08 complete — no more results after page 4
 💾 Wrote data/PQs_paginated/2026/day_2026-12-08.json
 🕒 Sleeping 3s...
 📅 Fetching: 2026-12-09 (year 2026)
-✅ 2026-12-09 complete — no more results after page 0
+✅ Page 0 for 2026-12-09 OK — 251 results
+✅ 2026-12-09 complete — no more results after page 1
 💾 Wrote data/PQs_paginated/2026/day_2026-12-09.json
 🕒 Sleeping 3s...
+📅 Fetching: 2026-12-10 (year 2026)
+✅ Page 0 for 2026-12-10 OK — 182 results
+✅ 2026-12-10 complete — no more results after page 1
+💾 Wrote data/PQs_paginated/2026/day_2026-12-10.json
+🕒 Sleeping 3s...
 🚀 Merging year 2026...
-✅ PQ fetch completed at Thu Dec 10 16:18:16 UTC 2026
+✅ PQ fetch completed at Fri Dec 11 17:32:05 UTC 2026

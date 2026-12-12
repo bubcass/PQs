@@ -7202,6 +7202,126 @@
   {
     "question": {
       "by": {
+        "showAs": "Shay Brennan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29",
+        "memberCode": "Shay-Brennan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Defence Forces",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_206",
+        "debateSectionId": "dbsect_206",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_206.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 181,
+      "showAs": "181. Deputy Shay Brennan asked the Minister for Defence the progress made in 2026 with regard to the Implementation Plan for the Report of the Commission on the Defence Forces. [87871/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_181",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Richard Boyd Barrett",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Richard-Boyd-Barrett.D.2011-03-09",
+        "memberCode": "Richard-Boyd-Barrett.D.2011-03-09"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Military Neutrality",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_207",
+        "debateSectionId": "dbsect_207",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_207.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 182,
+      "showAs": "182. Deputy Richard Boyd Barrett asked the Minister for Defence given her plan to remove the Triple Lock from 'conflict prevention' military missions in order that Irish Defence personnel can take part in missions without a UN Mandate, such as Operation Irini, the assurances she can provide to ensure that those missions will not expand beyond their initial remit and enable Irish Defence Forces personnel to become embroiled in wider military conflicts, such as spillover confrontations involving Russia, Ukraine, and NATO. [88051/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_182",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Seán Crowe",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Seán-Crowe.D.2002-06-06",
+        "memberCode": "Seán-Crowe.D.2002-06-06"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Military Aircraft",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_208",
+        "debateSectionId": "dbsect_208",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_208.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 183,
+      "showAs": "183. Deputy Seán Crowe asked the Minister for Defence to report on the status of all PC-12 aircraft; the recent ground towing incident involving a PC-12; the actions being taken to prevent future reoccurrence; and the recent halt on all operations involving the PC-12 fleet due to maintenance staff shortages. [87975/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_183",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Tom Brabazon",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Tom-Brabazon.D.2024-11-29",
         "memberCode": "Tom-Brabazon.D.2024-11-29"
@@ -7242,6 +7362,166 @@
   {
     "question": {
       "by": {
+        "showAs": "Keira Keogh",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Keira-Keogh.D.2024-11-29",
+        "memberCode": "Keira-Keogh.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Emergency Planning",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_209",
+        "debateSectionId": "dbsect_209",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_209.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 185,
+      "showAs": "185. Deputy Keira Keogh asked the Minister for Defence the role the Defence Forces currently play in supporting emergency response efforts during severe weather events in County Mayo; and whether additional resources are being considered to enhance regional resilience; and if she will make a statement on the matter. [88199/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_185",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Seán Kyne",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Seán-Kyne.D.2011-03-09",
+        "memberCode": "Seán-Kyne.D.2011-03-09"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Defence Forces",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_210",
+        "debateSectionId": "dbsect_210",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_210.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 186,
+      "showAs": "186. Deputy Seán Kyne asked the Minister for Defence the current timeline for the completion and publication of the National Veterans Policy, as committed to in the Programme for Government; and the key supports it will provide to veterans and their families. [88329/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_186",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Joe Neville",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Joe-Neville.D.2024-11-29",
+        "memberCode": "Joe-Neville.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Defence Forces",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_211",
+        "debateSectionId": "dbsect_211",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_211.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 187,
+      "showAs": "187. Deputy Joe Neville asked the Minister for Defence to outline the measures implemented by Government to improve the pay, working conditions and welfare of Defence Forces personnel in recent years; and the impact of these measures on recruitment and retention. [88277/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_187",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "John Clendennen",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/John-Clendennen.D.2024-11-29",
+        "memberCode": "John-Clendennen.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Communications Surveillance",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_212",
+        "debateSectionId": "dbsect_212",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_212.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 188,
+      "showAs": "188. Deputy John Clendennen asked the Minister for Defence the measures being taken or progressed by her Department to strengthen the protection and resilience of critical national infrastructure including strategically important communications infrastructure. [87815/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_188",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Paul Murphy",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Paul-Murphy.D.2014-10-10",
         "memberCode": "Paul-Murphy.D.2014-10-10"
@@ -7267,6 +7547,406 @@
       "questionNumber": 189,
       "showAs": "189. Deputy Paul Murphy asked the Minister for Defence if she will put the Defence (Amendment) Bill 2026 to the people in an ordinary referendum; and if she will make a statement on the matter. [88339/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_189",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Erin McGreehan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Erin-McGreehan.S.2020-06-29",
+        "memberCode": "Erin-McGreehan.S.2020-06-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Naval Service",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_213",
+        "debateSectionId": "dbsect_213",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_213.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 190,
+      "showAs": "190. Deputy Erin McGreehan asked the Minister for Defence if she has examined the potential for a naval base in Louth. [87866/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_190",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Donnchadh Ó Laoghaire",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Donnchadh-Ó-Laoghaire.D.2016-10-03",
+        "memberCode": "Donnchadh-Ó-Laoghaire.D.2016-10-03"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Air Corps",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_214",
+        "debateSectionId": "dbsect_214",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_214.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 191,
+      "showAs": "191. Deputy Donnchadh Ó Laoghaire asked the Minister for Defence the number of PC 12 Air Corps aircraft currently available for operations; the number that are currently grounded as unserviceable due to there being no technicians available to do corrosion checks; and if she will make a statement on the matter. [88352/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_191",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Donna McGettigan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Donna-McGettigan.D.2024-11-29",
+        "memberCode": "Donna-McGettigan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Airport Security",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_215",
+        "debateSectionId": "dbsect_215",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_215.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 192,
+      "showAs": "192. Deputy Donna McGettigan asked the Minister for Defence the annual cost of providing army personnel as security in Shannon Airport; and the way in which this figure compares to other airports in the Country. [86974/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_192",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Sean Fleming",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Seán-Fleming.D.1997-06-26",
+        "memberCode": "Seán-Fleming.D.1997-06-26"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Defence Forces",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_210",
+        "debateSectionId": "dbsect_210",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_210.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 193,
+      "showAs": "193. Deputy Sean Fleming asked the Minister for Defence for an update on the support she is providing for Defence Forces veterans’ organisations. [87868/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_193",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Seán Kyne",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Seán-Kyne.D.2011-03-09",
+        "memberCode": "Seán-Kyne.D.2011-03-09"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Defence Forces",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_217",
+        "debateSectionId": "dbsect_217",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_217.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 194,
+      "showAs": "194. Deputy Seán Kyne asked the Minister for Defence the number and location of Reserve Defence Force training centres currently in operation nationwide; and the measures being taken to improve access to training centres for reserves in rural areas and the West of Ireland. [88304/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_194",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Brian Brennan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Brian-Brennan.D.2024-11-29",
+        "memberCode": "Brian-Brennan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Military Neutrality",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_218",
+        "debateSectionId": "dbsect_218",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_218.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 195,
+      "showAs": "195. Deputy Brian Brennan asked the Minister for Defence to provide a clear statement to confirm that our neutrality will not be affected by the reform of the Triple Lock in the Defence (Amendment) Bill 2026. [88315/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_195",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Paul McAuliffe",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Paul-McAuliffe.D.2020-02-08",
+        "memberCode": "Paul-McAuliffe.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Capital Expenditure Programme",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_219",
+        "debateSectionId": "dbsect_219",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_219.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 196,
+      "showAs": "196. Deputy Paul McAuliffe asked the Minister for Defence the projected capital outturn for her Department in 2026 against the allocation of €300 million; the amount she expects to carry over into 2027; and the steps being taken to ensure her Department and the Defence Forces have the procurement capacity to deliver the €1.7 billion capital allocation under the National Development Plan 2026–2030. [87951/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_196",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Thomas Gould",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Thomas-Gould.D.2020-02-08",
+        "memberCode": "Thomas-Gould.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Defence",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Defence Forces",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_220",
+        "debateSectionId": "dbsect_220",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_220.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 197,
+      "showAs": "197. Deputy Thomas Gould asked the Minister for Defence the number of Irish troops she intends to send abroad in 2027. [87853/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_197",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Noel McCarthy",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Noel-McCarthy.D.2024-11-29",
+        "memberCode": "Noel-McCarthy.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Foreign",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Passport Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_221",
+        "debateSectionId": "dbsect_221",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_221.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 198,
+      "showAs": "198. Deputy Noel McCarthy asked the Minister for Foreign Affairs and Trade to provide an update on a passport application for a person (details supplied), where the applicant is seeking a name change and has provided substantial supporting documentation proving use of this name over the past two years but is still being requested for further proof. [88402/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_198",
+      "date": "2026-12-10",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-10"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Noel McCarthy",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Noel-McCarthy.D.2024-11-29",
+        "memberCode": "Noel-McCarthy.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Foreign",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Passport Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/dbsect_221",
+        "debateSectionId": "dbsect_221",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-10/writtens/mul@/dbsect_221.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 202,
+      "showAs": "202. Deputy Noel McCarthy asked the Minister for Foreign Affairs and Trade to outline the amount of documentation required to prove the use of a particular name over a two year period as part of a name change request on a passport application; and if after submission of this documentation, the procedure if no further supporting documents can be provided by the applicant in this regard. [88398/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-10/pq_202",
       "date": "2026-12-10",
       "house": {
         "showAs": "34th Dáil",

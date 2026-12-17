@@ -202,6 +202,46 @@
   {
     "question": {
       "by": {
+        "showAs": "Cathy Bennett",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Cathy-Bennett.D.2024-11-29",
+        "memberCode": "Cathy-Bennett.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Renewable Energy Generation",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_33",
+        "debateSectionId": "dbsect_33",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_33.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 6,
+      "showAs": "6. Deputy Cathy Bennett asked the Minister for Climate, Energy and the Environment the current SEAI grants and incentives available for solar panel installation, including eligibility criteria for pensioners and fuel allowance recipients. [89487/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_6",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Ruairí Ó Murchú",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ruairí-Ó-Murchú.D.2020-02-08",
         "memberCode": "Ruairí-Ó-Murchú.D.2020-02-08"
@@ -227,6 +267,46 @@
       "questionNumber": 7,
       "showAs": "7. Deputy Ruairí Ó Murchú asked the Minister for Climate, Energy and the Environment the number of applications received to date under the new solar PV grant scheme and the increased grant limits under the warmer homes scheme. [89338/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_7",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ryan O'Meara",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29",
+        "memberCode": "Ryan-O'Meara.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Renewable Energy Generation",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_34",
+        "debateSectionId": "dbsect_34",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_34.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 8,
+      "showAs": "8. Deputy Ryan O'Meara asked the Minister for Climate, Energy and the Environment the support available to customers that wish to purchase a battery and inverter for their solar panels, having previously received support under the solar PV scheme for medically vulnerable customers through their provider. [89517/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_8",
       "date": "2026-12-15",
       "house": {
         "showAs": "34th Dáil",
@@ -322,6 +402,46 @@
   {
     "question": {
       "by": {
+        "showAs": "Richard Boyd Barrett",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Richard-Boyd-Barrett.D.2011-03-09",
+        "memberCode": "Richard-Boyd-Barrett.D.2011-03-09"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Recycling Policy",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_35",
+        "debateSectionId": "dbsect_35",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_35.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 11,
+      "showAs": "11. Deputy Richard Boyd Barrett asked the Minister for Climate, Energy and the Environment his plans to increase waste recycling to at least the EU average level; and if he is considering renationalisation of waste collection services to improve services and increase recycling. [89496/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_11",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Darren O'Rourke",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Darren-O'Rourke.D.2020-02-08",
         "memberCode": "Darren-O'Rourke.D.2020-02-08"
@@ -402,6 +522,126 @@
   {
     "question": {
       "by": {
+        "showAs": "Barry Ward",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Barry-Ward.S.2020-03-30",
+        "memberCode": "Barry-Ward.S.2020-03-30"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Recycling Policy",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_36",
+        "debateSectionId": "dbsect_36",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_36.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 14,
+      "showAs": "14. Deputy Barry Ward asked the Minister for Climate, Energy and the Environment the position regarding any Departmental review of the deposit return scheme; the mechanisms in place to measure the success of the scheme and occur; and if he will make a statement on the matter. [88614/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_14",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Rose Conway-Walsh",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Rose-Conway-Walsh.S.2016-04-25",
+        "memberCode": "Rose-Conway-Walsh.S.2016-04-25"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Angling Sector",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_37",
+        "debateSectionId": "dbsect_37",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_37.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 15,
+      "showAs": "15. Deputy Rose Conway-Walsh asked the Minister for Climate, Energy and the Environment whether his Department has carried out an assessment on the impact of any proposed fishing restrictions on angling tourism, local businesses and employment in rural areas; and the measures that will be taken to mitigate potential economic losses. [79445/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_15",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Donnchadh Ó Laoghaire",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Donnchadh-Ó-Laoghaire.D.2016-10-03",
+        "memberCode": "Donnchadh-Ó-Laoghaire.D.2016-10-03"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Renewable Energy Generation",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_38",
+        "debateSectionId": "dbsect_38",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_38.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 16,
+      "showAs": "16. Deputy Donnchadh Ó Laoghaire asked the Minister for Climate, Energy and the Environment to discuss the difficulties caused for families with children with additional needs, given that the enhanced solar panels grant will not apply to houses built after 2025. [81342/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_16",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Ruairí Ó Murchú",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ruairí-Ó-Murchú.D.2020-02-08",
         "memberCode": "Ruairí-Ó-Murchú.D.2020-02-08"
@@ -427,6 +667,326 @@
       "questionNumber": 17,
       "showAs": "17. Deputy Ruairí Ó Murchú asked the Minister for Climate, Energy and the Environment if he will introduce an emergency support mechanism for households whose oil or gas boilers have irretrievably broken down in circumstances (details supplied); and the interim heating solutions that will be provided to ensure these households are not left without proper heating. [89335/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_17",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Conor D. McGuinness",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Conor-D-McGuinness.D.2024-11-29",
+        "memberCode": "Conor-D-McGuinness.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Environmental Schemes",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_39",
+        "debateSectionId": "dbsect_39",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_39.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 18,
+      "showAs": "18. Deputy Conor D. McGuinness asked the Minister for Climate, Energy and the Environment if he will extend energy grants scheme eligibility to ensure more people can qualify. [89475/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_18",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Jennifer Whitmore",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Jennifer-Whitmore.D.2020-02-08",
+        "memberCode": "Jennifer-Whitmore.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Climate Action Plan",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_40",
+        "debateSectionId": "dbsect_40",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_40.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 19,
+      "showAs": "19. Deputy Jennifer Whitmore asked the Minister for Climate, Energy and the Environment for an update on the publication of the Climate Action Plan 2026; and if he will make a statement on the matter. [89209/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_19",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Maurice Quinlivan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Maurice-Quinlivan.D.2016-10-03",
+        "memberCode": "Maurice-Quinlivan.D.2016-10-03"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Wind Energy Generation",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_41",
+        "debateSectionId": "dbsect_41",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_41.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 20,
+      "showAs": "20. Deputy Maurice Quinlivan asked the Minister for Climate, Energy and the Environment the steps that have been taken to advance the development of offshore wind energy at Foynes, Limerick. [89482/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_20",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Colm Burke",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Colm-Burke.S.2011-05-25",
+        "memberCode": "Colm-Burke.S.2011-05-25"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Environmental Schemes",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_42",
+        "debateSectionId": "dbsect_42",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_42.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 21,
+      "showAs": "21. Deputy Colm Burke asked the Minister for Climate, Energy and the Environment the action being taken by his Department to improve upon the current timeframe for the SEAI warmer homes scheme application process (details supplied). [89268/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_21",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Grace Boland",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Grace-Boland.D.2024-11-29",
+        "memberCode": "Grace-Boland.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Energy Policy",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_43",
+        "debateSectionId": "dbsect_43",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_43.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 22,
+      "showAs": "22. Deputy Grace Boland asked the Minister for Climate, Energy and the Environment the progress made in establishing a regulatory framework for community energy sharing; when households, businesses and community organisations will be able to share locally generated renewable electricity; and the measures being considered to ensure that consumers benefit financially from these arrangements. [89345/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_22",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "James O'Connor",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/James-O'Connor.D.2020-02-08",
+        "memberCode": "James-O'Connor.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Business Supports",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_44",
+        "debateSectionId": "dbsect_44",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_44.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 23,
+      "showAs": "23. Deputy James O'Connor asked the Minister for Climate, Energy and the Environment if he is considering introducing additional measures to support small and medium-sized businesses struggling with high electricity and energy costs; and whether consideration has been given to introducing further targeted financial supports for businesses in rural towns and villages. [89536/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_23",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Cahill",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Cahill.D.2024-11-29",
+        "memberCode": "Michael-Cahill.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Wind Energy Generation",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_41",
+        "debateSectionId": "dbsect_41",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_41.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 24,
+      "showAs": "24. Deputy Michael Cahill asked the Minister for Climate, Energy and the Environment the plans in place to provide and expedite offshore windfarms off the coast of Ireland. [89486/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_24",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Brendan Smith",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Brendan-Smith.D.1992-12-14",
+        "memberCode": "Brendan-Smith.D.1992-12-14"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Legislative Measures",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_45",
+        "debateSectionId": "dbsect_45",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_45.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 25,
+      "showAs": "25. Deputy Brendan Smith asked the Minister for Climate, Energy and the Environment in view of the urgent need to strengthen the electricity network if he will ensure that the Electricity (Supply) (Amendment) Bill 2026 will be progressed without further delay (details supplied). [89325/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_25",
       "date": "2026-12-15",
       "house": {
         "showAs": "34th Dáil",
@@ -482,6 +1042,46 @@
   {
     "question": {
       "by": {
+        "showAs": "Jennifer Whitmore",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Jennifer-Whitmore.D.2020-02-08",
+        "memberCode": "Jennifer-Whitmore.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Energy Policy",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_46",
+        "debateSectionId": "dbsect_46",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_46.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 27,
+      "showAs": "27. Deputy Jennifer Whitmore asked the Minister for Climate, Energy and the Environment for an update on his Department's work to Implement Additional Customer Protection Measures for Winter 2026-2027, as outlined in the NEAT National Energy Affordability Report and Action Plan; and if he will make a statement on the matter. [89211/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_27",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Darren O'Rourke",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Darren-O'Rourke.D.2020-02-08",
         "memberCode": "Darren-O'Rourke.D.2020-02-08"
@@ -507,6 +1107,126 @@
       "questionNumber": 28,
       "showAs": "28. Deputy Darren O'Rourke asked the Minister for Climate, Energy and the Environment for an update on the work of the national energy affordability task force. [88582/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_28",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Erin McGreehan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Erin-McGreehan.S.2020-06-29",
+        "memberCode": "Erin-McGreehan.S.2020-06-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Energy Policy",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_47",
+        "debateSectionId": "dbsect_47",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_47.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 29,
+      "showAs": "29. Deputy Erin McGreehan asked the Minister for Climate, Energy and the Environment for an update on achievements under the National Hydrogen Strategy. [89342/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_29",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Albert Dolan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Albert-Dolan.D.2024-11-29",
+        "memberCode": "Albert-Dolan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Renewable Energy Generation",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_48",
+        "debateSectionId": "dbsect_48",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_48.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 30,
+      "showAs": "30. Deputy Albert Dolan asked the Minister for Climate, Energy and the Environment whether he will review the random selection process for the provision of solar PV panels to medically vulnerable households; if he recognises the difficulties this approach presents for individuals who rely on electricity for essential medical equipment and who may face significant energy costs; whether he will consider introducing a dedicated application process that prioritises households on the basis of medical need rather than random selection; and if he will make a statement on the matter. [89259/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_30",
+      "date": "2026-12-15",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-12-15"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Roderic O'Gorman",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Roderic-O'Gorman.D.2020-02-08",
+        "memberCode": "Roderic-O'Gorman.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Climate",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Climate Action Plan",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/dbsect_40",
+        "debateSectionId": "dbsect_40",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-12-15/writtens/mul@/dbsect_40.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 35,
+      "showAs": "35. Deputy Roderic O'Gorman asked the Minister for Climate, Energy and the Environment when the 2026 Climate Action Plan will be published. [89543/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-12-15/pq_35",
       "date": "2026-12-15",
       "house": {
         "showAs": "34th Dáil",

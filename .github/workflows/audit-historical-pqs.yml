@@ -1,0 +1,38 @@
+name: Quarterly historical PQ audit
+
+on:
+  schedule:
+    - cron: '17 16 1 1,4,7,10 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pq-canonical-data
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Reconcile historical questions
+        run: python3 scripts/audit-historical-pqs.py
+
+      - name: Commit corrected daily and annual files
+        run: |
+          git add -- data/PQs_paginated 'PQs_*_paginated.json'
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git commit -m "Reconcile historical parliamentary questions"
+          git push origin HEAD:main

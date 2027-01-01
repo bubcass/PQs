@@ -14,6 +14,10 @@ on:
   schedule:
     - cron: '0 2 * * *'  # Run daily at 2 a.m. GMT/UTC
 
+concurrency:
+  group: pq-canonical-data
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest

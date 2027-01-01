@@ -8882,6 +8882,126 @@
   {
     "question": {
       "by": {
+        "showAs": "Pa Daly",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Pa-Daly.D.2020-02-08",
+        "memberCode": "Pa-Daly.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Childcare Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_206",
+        "debateSectionId": "dbsect_206",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_206.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 228,
+      "showAs": "228. Deputy Pa Daly asked the Minister for Children, Disability and Equality if as part of the ongoing evaluation of the national childcare scheme, consideration will be given to amending the under-attendance rules to allow working parents greater flexibility to collect children early, bring them in later, or facilitate extracurricular activities and family time, without risking a reduction in their NCS subsidy where their underlying childcare requirement has not changed. [70776/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_228",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Claire Kerrane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Claire-Kerrane.D.2020-02-08",
+        "memberCode": "Claire-Kerrane.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Departmental Projects",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_207",
+        "debateSectionId": "dbsect_207",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_207.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 229,
+      "showAs": "229. Deputy Claire Kerrane asked the Minister for Children, Disability and Equality in relation to the new State-led announcement and specifically in an area (details supplied) what is being purchased for these projects; the persons or bodies these buildings are being bought from; and if there is private provider involvement. [70785/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_229",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Catherine Callaghan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Catherine-Callaghan.D.2024-11-29",
+        "memberCode": "Catherine-Callaghan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Childcare Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_208",
+        "debateSectionId": "dbsect_208",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_208.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 230,
+      "showAs": "230. Deputy Catherine Callaghan asked the Minister for Children, Disability and Equality whether she is aware that families who require flexible, occasional or shift-work childcare arrangements can be unable to avail of national childcare scheme subsidies where afterschool childcare places are booked on an intermittent rather than regular basis; whether her Department has examined the impact of this on working families; and whether any changes are planned to the national childcare scheme to ensure that families with non-standard working patterns can access childcare subsidies on an equitable basis. [70839/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_230",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
         "showAs": "Matt Carthy",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Matt-Carthy.D.2020-02-08",
         "memberCode": "Matt-Carthy.D.2020-02-08"
@@ -8894,11 +9014,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Funding",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_206",
-        "debateSectionId": "dbsect_206",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_209",
+        "debateSectionId": "dbsect_209",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_206.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_209.xml"
           },
           "pdf": null
         }
@@ -8934,11 +9054,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Data",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_207",
-        "debateSectionId": "dbsect_207",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_210",
+        "debateSectionId": "dbsect_210",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_207.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_210.xml"
           },
           "pdf": null
         }
@@ -8947,6 +9067,166 @@
       "questionNumber": 232,
       "showAs": "232. Deputy Liam Quaide asked the Minister for Children, Disability and Equality the number of adults currently living in residential disability placements located more than 50 kilometers from their family home, more than 100 kilometers from their family home; and the figures by HSE health region and provider type. [70878/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_232",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Emer Currie",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Emer-Currie.S.2020-06-29",
+        "memberCode": "Emer-Currie.S.2020-06-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Departmental Data",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_211",
+        "debateSectionId": "dbsect_211",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_211.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 233,
+      "showAs": "233. Deputy Emer Currie asked the Minister for Children, Disability and Equality the number of applications made for the €25 million building blocks extension scheme; the number of successful applications; the number rejected; and if she will make a statement on the matter. [70870/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_233",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Emer Currie",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Emer-Currie.S.2020-06-29",
+        "memberCode": "Emer-Currie.S.2020-06-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Departmental Data",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_212",
+        "debateSectionId": "dbsect_212",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_212.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 234,
+      "showAs": "234. Deputy Emer Currie asked the Minister for Children, Disability and Equality the total amount of projects that have drawn down funding from the €25 million building blocks extension scheme; the total amount of funding that has been drawn down, in tabular form; and if she will make a statement on the matter. [70871/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_234",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Shay Brennan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29",
+        "memberCode": "Shay-Brennan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Childcare Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_213",
+        "debateSectionId": "dbsect_213",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_213.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 235,
+      "showAs": "235. Deputy Shay Brennan asked the Minister for Children, Disability and Equality to outline the administrative and statutory basis for the current national childcare scheme eight-week attendance threshold rule; if her Department will issue updated guidance to childcare providers to allow greater flexibility for working families who retain and pay for full-time places but use them flexibly; and if she will make a statement on the matter. [70905/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_235",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Shay Brennan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29",
+        "memberCode": "Shay-Brennan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Childcare Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_214",
+        "debateSectionId": "dbsect_214",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_214.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 236,
+      "showAs": "236. Deputy Shay Brennan asked the Minister for Children, Disability and Equality to review the operation of the national childcare scheme attendance and under-attendance rules for school-age and after-school care; if she is aware that parents who contract and pay for full-time after-school places are receiving warnings regarding the loss or reduction of their €2.14/hour subsidy when children participate in standard childhood activities such as extracurricular sports, music, or early collections; and if she will consider amending the scheme so that subsidies reflect contracted and paid-for hours while maintaining necessary safeguards against abandoned places. [70904/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_236",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -8974,11 +9254,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Policies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_208",
-        "debateSectionId": "dbsect_208",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_215",
+        "debateSectionId": "dbsect_215",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_208.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_215.xml"
           },
           "pdf": null
         }
@@ -9014,11 +9294,11 @@
       },
       "debateSection": {
         "showAs": "Health Service Executive",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_209",
-        "debateSectionId": "dbsect_209",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_216",
+        "debateSectionId": "dbsect_216",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_209.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_216.xml"
           },
           "pdf": null
         }
@@ -9027,6 +9307,86 @@
       "questionNumber": 238,
       "showAs": "238. Deputy Shay Brennan asked the Minister for Children, Disability and Equality to clarify the specific legal statute and statutory basis referenced by the HSE in recent correspondence regarding the legal obligations of parents of children or adults with a disability, as distinct from the legal obligations applicable to other parents; the way in which the State interprets these legal duties to differ in law; and if she will make a statement on the matter. [70936/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_238",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Shay Brennan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29",
+        "memberCode": "Shay-Brennan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Budget 2027",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_217",
+        "debateSectionId": "dbsect_217",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_217.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 239,
+      "showAs": "239. Deputy Shay Brennan asked the Minister for Children, Disability and Equality the measures being taken in the preparation of Budget 2027 to ensure that funding allocated for disability services includes specific, ring-fenced financial support exclusively designated for adults with an intellectual disability (ID); the way in which these allocations will be protected from absorption into general sector operational deficits; and if she will make a statement on the matter. [70937/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_239",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "George Lawlor",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/George-Lawlor.D.2024-11-29",
+        "memberCode": "George-Lawlor.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Departmental Data",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_218",
+        "debateSectionId": "dbsect_218",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_218.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 240,
+      "showAs": "240. Deputy George Lawlor asked the Minister for Children, Disability and Equality the number of children referred to Wexford CDNT; the number of children that are on the waitlist to access this service; and the number of children currently receiving therapies, in tabular form. [70950/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_240",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -9054,11 +9414,11 @@
       },
       "debateSection": {
         "showAs": "Disability Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_210",
-        "debateSectionId": "dbsect_210",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_219",
+        "debateSectionId": "dbsect_219",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_210.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_219.xml"
           },
           "pdf": null
         }
@@ -9067,6 +9427,46 @@
       "questionNumber": 241,
       "showAs": "241. Deputy Ruth Coppinger asked the Minister for Children, Disability and Equality to provide the most up to date waiting times for the CDNT teams in the Dublin 15 and Dublin 7 areas. [70770/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_241",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Shay Brennan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Shay-Brennan.D.2024-11-29",
+        "memberCode": "Shay-Brennan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Children",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Disability Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_220",
+        "debateSectionId": "dbsect_220",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_220.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 242,
+      "showAs": "242. Deputy Shay Brennan asked the Minister for Children, Disability and Equality the position regarding the non-publication of a report (details supplied) into public disability services commissioned by or on behalf of the HSE; the rationale for withholding its release from public and parliamentary scrutiny; the nature of her Department's oversight role regarding this decision; when the report will be published in full; and if she will make a statement on the matter. [70938/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_242",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -9094,366 +9494,6 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_211",
-        "debateSectionId": "dbsect_211",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_211.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 243,
-      "showAs": "243. Deputy Peadar Tóibín asked the Minister for Health if she is aware of concerns that some people living with Friedreich’s ataxia may face significant delays in accessing skyclarys (omaveloxolone) despite its reimbursement from 1 October 2026 due to capacity constraints at the combined ataxia clinic at Tallaght University Hospital; the estimated timeframe within which all eligible patients will have commenced treatment; if additional resources will be provided to support treatment initiation and monitoring; the current waiting time for a Friedreich’s ataxia clinic appointment; and the measures being taken to address same. [70694/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_243",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_212",
-        "debateSectionId": "dbsect_212",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_212.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 244,
-      "showAs": "244. Deputy Ken O'Flynn asked the Minister for Health the steps being taken to address the gap in pay, mileage and conditions between home support workers directly employed by the HSE and those employed by approved private providers delivering HSE funded hours; whether any provision will be made in Budget 2027 for this purpose; and if she will make a statement on the matter. [70767/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_244",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_213",
-        "debateSectionId": "dbsect_213",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_213.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 245,
-      "showAs": "245. Deputy Ken O'Flynn asked the Minister for Health whether the HSE home support tender or service arrangements with approved private providers include any minimum requirement for mileage reimbursement for workers using their own vehicles between clients; whether the HSE has examined the mileage rates actually paid by approved providers; and if she will make a statement on the matter. [70766/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_245",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_214",
-        "debateSectionId": "dbsect_214",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_214.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 246,
-      "showAs": "246. Deputy Ken O'Flynn asked the Minister for Health the hourly rate paid by the HSE to approved private home support providers in the Cork North Central area and nationally in 2025 and to date in 2026; the proportion of that rate the HSE expects to be passed on to front line home support workers in pay; and if she will make a statement on the matter. [70765/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_246",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_215",
-        "debateSectionId": "dbsect_215",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_215.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 247,
-      "showAs": "247. Deputy Ken O'Flynn asked the Minister for Health the number of doctors recruited from outside the EU currently working in each hospital in the HSE South West region, in tabular form; and if she will make a statement on the matter. [70764/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_247",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_217",
-        "debateSectionId": "dbsect_217",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_217.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 248,
-      "showAs": "248. Deputy Ken O'Flynn asked the Minister for Health whether the HSE South West has, since the findings of the internal audit of non-EU doctor recruitment were reported, verified that all doctors recruited from outside the EU and currently working at Cork University Hospital, the Mercy University Hospital, the South Infirmary Victoria University Hospital and Mallow General Hospital hold Garda vetting, overseas police clearance and evidence of English language competence; if not, the reason; and if she will make a statement on the matter. [70762/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_248",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_218",
-        "debateSectionId": "dbsect_218",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_218.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 249,
-      "showAs": "249. Deputy Ken O'Flynn asked the Minister for Health the specific national HSE body or committee responsible for determining the scope of the internal audit of non-EU doctor recruitment; whether that body has considered extending the audit to further regions; the date on which any such decision is expected; and if she will make a statement on the matter. [70761/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_249",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_219",
-        "debateSectionId": "dbsect_219",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_219.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 250,
-      "showAs": "250. Deputy Ken O'Flynn asked the Minister for Health the hospitals and HSE regions included in the sample examined by the recent HSE internal audit of non-EU doctor recruitment; whether any hospital in the HSE South West region was included; and if she will make a statement on the matter. [70760/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_250",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_220",
-        "debateSectionId": "dbsect_220",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_220.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 251,
-      "showAs": "251. Deputy Ken O'Flynn asked the Minister for Health if she will reconcile the HSE's stated reason for changes to the domino scheme at Cork University Maternity Hospital, namely a shortage of midwifery staff, with any withdrawal or alteration of job offers made to newly qualified midwives at the hospital in 2026; and if she will make a statement on the matter. [70757/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_251",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_221",
         "debateSectionId": "dbsect_221",
         "formats": {
@@ -9464,9 +9504,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 252,
-      "showAs": "252. Deputy Ken O'Flynn asked the Minister for Health whether the commitment to offer permanent contracts to all nursing and midwifery graduates remains in place for 2026 graduates in HSE South West; the number of 2026 nursing and midwifery graduates in HSE South West who have been offered permanent posts, posts on the staff bank, or no post, respectively; and if she will make a statement on the matter. [70756/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_252",
+      "questionNumber": 243,
+      "showAs": "243. Deputy Peadar Tóibín asked the Minister for Health if she is aware of concerns that some people living with Friedreich’s ataxia may face significant delays in accessing skyclarys (omaveloxolone) despite its reimbursement from 1 October 2026 due to capacity constraints at the combined ataxia clinic at Tallaght University Hospital; the estimated timeframe within which all eligible patients will have commenced treatment; if additional resources will be provided to support treatment initiation and monitoring; the current waiting time for a Friedreich’s ataxia clinic appointment; and the measures being taken to address same. [70694/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_243",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -9504,6 +9544,366 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 244,
+      "showAs": "244. Deputy Ken O'Flynn asked the Minister for Health the steps being taken to address the gap in pay, mileage and conditions between home support workers directly employed by the HSE and those employed by approved private providers delivering HSE funded hours; whether any provision will be made in Budget 2027 for this purpose; and if she will make a statement on the matter. [70767/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_244",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_223",
+        "debateSectionId": "dbsect_223",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_223.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 245,
+      "showAs": "245. Deputy Ken O'Flynn asked the Minister for Health whether the HSE home support tender or service arrangements with approved private providers include any minimum requirement for mileage reimbursement for workers using their own vehicles between clients; whether the HSE has examined the mileage rates actually paid by approved providers; and if she will make a statement on the matter. [70766/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_245",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_224",
+        "debateSectionId": "dbsect_224",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_224.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 246,
+      "showAs": "246. Deputy Ken O'Flynn asked the Minister for Health the hourly rate paid by the HSE to approved private home support providers in the Cork North Central area and nationally in 2025 and to date in 2026; the proportion of that rate the HSE expects to be passed on to front line home support workers in pay; and if she will make a statement on the matter. [70765/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_246",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_225",
+        "debateSectionId": "dbsect_225",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_225.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 247,
+      "showAs": "247. Deputy Ken O'Flynn asked the Minister for Health the number of doctors recruited from outside the EU currently working in each hospital in the HSE South West region, in tabular form; and if she will make a statement on the matter. [70764/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_247",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_227",
+        "debateSectionId": "dbsect_227",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_227.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 248,
+      "showAs": "248. Deputy Ken O'Flynn asked the Minister for Health whether the HSE South West has, since the findings of the internal audit of non-EU doctor recruitment were reported, verified that all doctors recruited from outside the EU and currently working at Cork University Hospital, the Mercy University Hospital, the South Infirmary Victoria University Hospital and Mallow General Hospital hold Garda vetting, overseas police clearance and evidence of English language competence; if not, the reason; and if she will make a statement on the matter. [70762/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_248",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_228",
+        "debateSectionId": "dbsect_228",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_228.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 249,
+      "showAs": "249. Deputy Ken O'Flynn asked the Minister for Health the specific national HSE body or committee responsible for determining the scope of the internal audit of non-EU doctor recruitment; whether that body has considered extending the audit to further regions; the date on which any such decision is expected; and if she will make a statement on the matter. [70761/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_249",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_229",
+        "debateSectionId": "dbsect_229",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_229.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 250,
+      "showAs": "250. Deputy Ken O'Flynn asked the Minister for Health the hospitals and HSE regions included in the sample examined by the recent HSE internal audit of non-EU doctor recruitment; whether any hospital in the HSE South West region was included; and if she will make a statement on the matter. [70760/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_250",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_230",
+        "debateSectionId": "dbsect_230",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_230.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 251,
+      "showAs": "251. Deputy Ken O'Flynn asked the Minister for Health if she will reconcile the HSE's stated reason for changes to the domino scheme at Cork University Maternity Hospital, namely a shortage of midwifery staff, with any withdrawal or alteration of job offers made to newly qualified midwives at the hospital in 2026; and if she will make a statement on the matter. [70757/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_251",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_231",
+        "debateSectionId": "dbsect_231",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_231.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 252,
+      "showAs": "252. Deputy Ken O'Flynn asked the Minister for Health whether the commitment to offer permanent contracts to all nursing and midwifery graduates remains in place for 2026 graduates in HSE South West; the number of 2026 nursing and midwifery graduates in HSE South West who have been offered permanent posts, posts on the staff bank, or no post, respectively; and if she will make a statement on the matter. [70756/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_252",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_232",
+        "debateSectionId": "dbsect_232",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_232.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 253,
       "showAs": "253. Deputy Ken O'Flynn asked the Minister for Health the number of midwifery graduates from University College Cork who were offered posts at Cork University Maternity Hospital in 2026; the number of those offers subsequently withdrawn, rescinded or altered; the number converted to staff bank or non permanent arrangements; the reasons for any such changes; and if she will make a statement on the matter. [70755/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_253",
@@ -9534,11 +9934,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_223",
-        "debateSectionId": "dbsect_223",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_233",
+        "debateSectionId": "dbsect_233",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_223.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_233.xml"
           },
           "pdf": null
         }
@@ -9574,11 +9974,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_224",
-        "debateSectionId": "dbsect_224",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_234",
+        "debateSectionId": "dbsect_234",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_224.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_234.xml"
           },
           "pdf": null
         }
@@ -9614,11 +10014,11 @@
       },
       "debateSection": {
         "showAs": "Dental Services ",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_225",
-        "debateSectionId": "dbsect_225",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_235",
+        "debateSectionId": "dbsect_235",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_225.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_235.xml"
           },
           "pdf": null
         }
@@ -9654,11 +10054,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_226",
-        "debateSectionId": "dbsect_226",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_236",
+        "debateSectionId": "dbsect_236",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_226.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_236.xml"
           },
           "pdf": null
         }
@@ -9694,11 +10094,11 @@
       },
       "debateSection": {
         "showAs": "Medical Qualifications",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_227",
-        "debateSectionId": "dbsect_227",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_237",
+        "debateSectionId": "dbsect_237",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_227.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_237.xml"
           },
           "pdf": null
         }
@@ -9734,11 +10134,11 @@
       },
       "debateSection": {
         "showAs": "Medical Qualifications",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_228",
-        "debateSectionId": "dbsect_228",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_238",
+        "debateSectionId": "dbsect_238",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_228.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_238.xml"
           },
           "pdf": null
         }
@@ -9774,11 +10174,11 @@
       },
       "debateSection": {
         "showAs": "Medical Qualifications",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_229",
-        "debateSectionId": "dbsect_229",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_239",
+        "debateSectionId": "dbsect_239",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_229.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_239.xml"
           },
           "pdf": null
         }
@@ -9814,11 +10214,11 @@
       },
       "debateSection": {
         "showAs": "Medical Qualifications",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_230",
-        "debateSectionId": "dbsect_230",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_240",
+        "debateSectionId": "dbsect_240",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_230.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_240.xml"
           },
           "pdf": null
         }
@@ -9854,11 +10254,11 @@
       },
       "debateSection": {
         "showAs": "Medical Qualifications",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_231",
-        "debateSectionId": "dbsect_231",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_241",
+        "debateSectionId": "dbsect_241",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_231.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_241.xml"
           },
           "pdf": null
         }
@@ -9894,11 +10294,11 @@
       },
       "debateSection": {
         "showAs": "Medical Qualifications",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_232",
-        "debateSectionId": "dbsect_232",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_242",
+        "debateSectionId": "dbsect_242",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_232.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_242.xml"
           },
           "pdf": null
         }
@@ -9934,11 +10334,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_233",
-        "debateSectionId": "dbsect_233",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_243",
+        "debateSectionId": "dbsect_243",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_233.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_243.xml"
           },
           "pdf": null
         }
@@ -9974,11 +10374,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_234",
-        "debateSectionId": "dbsect_234",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_244",
+        "debateSectionId": "dbsect_244",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_234.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_244.xml"
           },
           "pdf": null
         }
@@ -10014,11 +10414,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_235",
-        "debateSectionId": "dbsect_235",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_245",
+        "debateSectionId": "dbsect_245",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_235.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_245.xml"
           },
           "pdf": null
         }
@@ -10054,11 +10454,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_236",
-        "debateSectionId": "dbsect_236",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_246",
+        "debateSectionId": "dbsect_246",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_236.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_246.xml"
           },
           "pdf": null
         }
@@ -10094,11 +10494,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_237",
-        "debateSectionId": "dbsect_237",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_247",
+        "debateSectionId": "dbsect_247",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_237.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_247.xml"
           },
           "pdf": null
         }
@@ -10134,11 +10534,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_239",
-        "debateSectionId": "dbsect_239",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_249",
+        "debateSectionId": "dbsect_249",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_239.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_249.xml"
           },
           "pdf": null
         }
@@ -10174,11 +10574,11 @@
       },
       "debateSection": {
         "showAs": "Home Care Packages",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_240",
-        "debateSectionId": "dbsect_240",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_250",
+        "debateSectionId": "dbsect_250",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_240.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_250.xml"
           },
           "pdf": null
         }
@@ -10187,6 +10587,46 @@
       "questionNumber": 270,
       "showAs": "270. Deputy Niamh Smyth asked the Minister for Health the reason a person (details supplied) was given a care home support plan and no carer has been allocated. [70833/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_270",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Roderic O'Gorman",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Roderic-O'Gorman.D.2020-02-08",
+        "memberCode": "Roderic-O'Gorman.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_251",
+        "debateSectionId": "dbsect_251",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_251.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 271,
+      "showAs": "271. Deputy Roderic O'Gorman asked the Minister for Health the current capacity in the national forensic mental health service; the current number of persons admitted to the services; the current number waiting for placement; and the services offered to them while waiting for admission. [70828/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_271",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -10214,11 +10654,11 @@
       },
       "debateSection": {
         "showAs": "General Practitioner Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_241",
-        "debateSectionId": "dbsect_241",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_252",
+        "debateSectionId": "dbsect_252",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_241.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_252.xml"
           },
           "pdf": null
         }
@@ -10254,11 +10694,11 @@
       },
       "debateSection": {
         "showAs": "General Practitioner Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_242",
-        "debateSectionId": "dbsect_242",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_253",
+        "debateSectionId": "dbsect_253",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_242.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_253.xml"
           },
           "pdf": null
         }
@@ -10267,6 +10707,46 @@
       "questionNumber": 273,
       "showAs": "273. Deputy David Cullinane asked the Minister for Health the number of requests received from persons resident in County Waterford for assistance with assignment to a GP or dentist, from medical card holders, GP visit card holders and persons without such qualification, for the year to date and the equivalent period in 2025, in tabular form. [70886/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_273",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Duncan Smith",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Duncan-Smith.D.2020-02-08",
+        "memberCode": "Duncan-Smith.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_254",
+        "debateSectionId": "dbsect_254",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_254.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 274,
+      "showAs": "274. Deputy Duncan Smith asked the Minister for Health the mental health treatment services available for individuals in Dublin Fingal east when they turn 18, and are discharged from the child and adolescence mental health service. [70719/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_274",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -10294,11 +10774,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Schemes",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_243",
-        "debateSectionId": "dbsect_243",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_255",
+        "debateSectionId": "dbsect_255",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_243.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_255.xml"
           },
           "pdf": null
         }
@@ -10334,11 +10814,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_244",
-        "debateSectionId": "dbsect_244",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_256",
+        "debateSectionId": "dbsect_256",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_244.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_256.xml"
           },
           "pdf": null
         }
@@ -10374,11 +10854,11 @@
       },
       "debateSection": {
         "showAs": "Insurance Coverage",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_245",
-        "debateSectionId": "dbsect_245",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_257",
+        "debateSectionId": "dbsect_257",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_245.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_257.xml"
           },
           "pdf": null
         }
@@ -10414,11 +10894,11 @@
       },
       "debateSection": {
         "showAs": "Dental Services ",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_246",
-        "debateSectionId": "dbsect_246",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_258",
+        "debateSectionId": "dbsect_258",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_246.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_258.xml"
           },
           "pdf": null
         }
@@ -10454,11 +10934,11 @@
       },
       "debateSection": {
         "showAs": "Dental Services ",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_247",
-        "debateSectionId": "dbsect_247",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_259",
+        "debateSectionId": "dbsect_259",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_247.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_259.xml"
           },
           "pdf": null
         }
@@ -10494,11 +10974,11 @@
       },
       "debateSection": {
         "showAs": "Dental Services ",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_248",
-        "debateSectionId": "dbsect_248",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_260",
+        "debateSectionId": "dbsect_260",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_248.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_260.xml"
           },
           "pdf": null
         }
@@ -10534,11 +11014,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_249",
-        "debateSectionId": "dbsect_249",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_261",
+        "debateSectionId": "dbsect_261",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_249.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_261.xml"
           },
           "pdf": null
         }
@@ -10573,12 +11053,52 @@
         "roleCode": null
       },
       "debateSection": {
-        "showAs": "Home Help Service",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_250",
-        "debateSectionId": "dbsect_250",
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_262",
+        "debateSectionId": "dbsect_262",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_250.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_262.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 282,
+      "showAs": "282. Deputy David Cullinane asked the Minister for Health the number of people resident in County Waterford on CAMHS waiting lists at the end of September 2026, by team and waiting time bands; and the average, median and longest waiting time, in tabular form. [70881/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_282",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "David Cullinane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
+        "memberCode": "David-Cullinane.S.2011-05-25"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Home Help Service",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_263",
+        "debateSectionId": "dbsect_263",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_263.xml"
           },
           "pdf": null
         }
@@ -10614,11 +11134,11 @@
       },
       "debateSection": {
         "showAs": "Ambulance Service",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_251",
-        "debateSectionId": "dbsect_251",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_264",
+        "debateSectionId": "dbsect_264",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_251.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_264.xml"
           },
           "pdf": null
         }
@@ -10653,12 +11173,52 @@
         "roleCode": null
       },
       "debateSection": {
-        "showAs": "Departmental Data",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_252",
-        "debateSectionId": "dbsect_252",
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_265",
+        "debateSectionId": "dbsect_265",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_252.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_265.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 285,
+      "showAs": "285. Deputy Ken O'Flynn asked the Minister for Health the number of consultants on the public-only consultant contract 2023 by hospital group; and the number of those currently rostered for Saturday and weekday evening work, in tabular form. [70922/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_285",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Departmental Data",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_266",
+        "debateSectionId": "dbsect_266",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_266.xml"
           },
           "pdf": null
         }
@@ -10694,11 +11254,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Contracts",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_253",
-        "debateSectionId": "dbsect_253",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_267",
+        "debateSectionId": "dbsect_267",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_253.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_267.xml"
           },
           "pdf": null
         }
@@ -10734,11 +11294,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Data",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_254",
-        "debateSectionId": "dbsect_254",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_268",
+        "debateSectionId": "dbsect_268",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_254.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_268.xml"
           },
           "pdf": null
         }
@@ -10774,11 +11334,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_255",
-        "debateSectionId": "dbsect_255",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_269",
+        "debateSectionId": "dbsect_269",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_255.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_269.xml"
           },
           "pdf": null
         }
@@ -10814,11 +11374,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_256",
-        "debateSectionId": "dbsect_256",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_270",
+        "debateSectionId": "dbsect_270",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_256.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_270.xml"
           },
           "pdf": null
         }
@@ -10854,11 +11414,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_257",
-        "debateSectionId": "dbsect_257",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_271",
+        "debateSectionId": "dbsect_271",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_257.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_271.xml"
           },
           "pdf": null
         }
@@ -10894,11 +11454,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_258",
-        "debateSectionId": "dbsect_258",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_272",
+        "debateSectionId": "dbsect_272",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_258.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_272.xml"
           },
           "pdf": null
         }
@@ -10934,566 +11494,6 @@
       },
       "debateSection": {
         "showAs": "Women's Health",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_260",
-        "debateSectionId": "dbsect_260",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_260.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 293,
-      "showAs": "293. Deputy Naoise Ó Cearúil asked the Minister for Health whether consideration is being given to increasing the level of dedicated funding available for women's health research beyond the €1 million allocated in each of 2026 and 2027; and whether any review of future funding requirements is planned. [70798/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_293",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_261",
-        "debateSectionId": "dbsect_261",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_261.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 294,
-      "showAs": "294. Deputy Ken O'Flynn asked the Minister for Health further to Parliamentary Question No. 397 of 17 September 2026, the approved pay budget for public health nursing in the HSE South West region for 2025 and 2026; and the number of public health nurses employed in the Cork north and east areas at the end of each of those years. [70914/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_294",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_262",
-        "debateSectionId": "dbsect_262",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_262.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 295,
-      "showAs": "295. Deputy Ken O'Flynn asked the Minister for Health the reasons for the disparity in speech and language therapy waiting times between the Cork north and east areas and the Cork south and west areas, including the number of speech and language therapists in whole-time equivalent terms in each area at the end of August 2026; and if she will make a statement on the matter. [70913/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_295",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Pa Daly",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Pa-Daly.D.2020-02-08",
-        "memberCode": "Pa-Daly.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_263",
-        "debateSectionId": "dbsect_263",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_263.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 296,
-      "showAs": "296. Deputy Pa Daly asked the Minister for Health the contingency arrangements that are available where a child with complex medical needs has been allocated HSE-funded home nursing hours but the contracted provider is unable to deliver those hours; and if an alternative provider or other arrangement can be put in place in the case of a child (details supplied) who has experienced a substantial ongoing shortfall in their allocated nursing care. [70930/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_296",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Mairéad Farrell",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08",
-        "memberCode": "Mairéad-Farrell.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_264",
-        "debateSectionId": "dbsect_264",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_264.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 297,
-      "showAs": "297. Deputy Mairéad Farrell asked the Minister for Health the action the HSE and the HPRA are taking on the current supply shortage of budesonide orodispersible tablets in the State. [70849/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_297",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Mairéad Farrell",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08",
-        "memberCode": "Mairéad-Farrell.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_265",
-        "debateSectionId": "dbsect_265",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_265.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 298,
-      "showAs": "298. Deputy Mairéad Farrell asked the Minister for Health the status of the HSE's assessment of dupilumab for eosinophilic oesophagitis; and the expected date of a decision. [70850/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_298",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Claire Kerrane",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Claire-Kerrane.D.2020-02-08",
-        "memberCode": "Claire-Kerrane.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_266",
-        "debateSectionId": "dbsect_266",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_266.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 299,
-      "showAs": "299. Deputy Claire Kerrane asked the Minister for Health the reason a critical post (details supplied) remains unfilled four years after it was vacated despite long waiting lists and levels of need within the immediate community the service serves; the efforts made to fill this post since; and to provide immediate funding to fill this post immediately and make every effort to do so urgently. [70847/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_299",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Carol Nolan",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Carol-Nolan.D.2016-10-03",
-        "memberCode": "Carol-Nolan.D.2016-10-03"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_267",
-        "debateSectionId": "dbsect_267",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_267.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 300,
-      "showAs": "300. Deputy Carol Nolan asked the Minister for Health whether internal audits have examined qualification fraud risks in HSE recruitment since 2020. [70868/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_300",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Carol Nolan",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Carol-Nolan.D.2016-10-03",
-        "memberCode": "Carol-Nolan.D.2016-10-03"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_268",
-        "debateSectionId": "dbsect_268",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_268.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 301,
-      "showAs": "301. Deputy Carol Nolan asked the Minister for Health the number of recruitment applications rejected due to false, altered or unverifiable academic qualifications in each year since 2020. [70869/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_301",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "David Cullinane",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
-        "memberCode": "David-Cullinane.S.2011-05-25"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Hospital Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_269",
-        "debateSectionId": "dbsect_269",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_269.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 302,
-      "showAs": "302. Deputy David Cullinane asked the Minister for Health the number of hospital-initiated scheduled care cancellations by month in the year to date, by hospital, appointment or procedure type and reason, in tabular form. [70873/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_302",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "David Cullinane",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
-        "memberCode": "David-Cullinane.S.2011-05-25"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Cancer Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_270",
-        "debateSectionId": "dbsect_270",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_270.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 303,
-      "showAs": "303. Deputy David Cullinane asked the Minister for Health the compliance rate with each key performance indicator for cancer diagnosis and treatment, nationally and by designated cancer centre, for the year to date, by treatment modality, in tabular form; the number of patients treated; the number and percentage treated within and outside the relevant target timeframe; and the median and longest wait timeframes. [70872/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_303",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Réada Cronin",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08",
-        "memberCode": "Réada-Cronin.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Hospital Facilities",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_271",
-        "debateSectionId": "dbsect_271",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_271.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 304,
-      "showAs": "304. Deputy Réada Cronin asked the Minister for Health whether an expansion of theatre capacity is planned at Naas General Hospital; and if she will make a statement on the matter. [70956/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_304",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Réada Cronin",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08",
-        "memberCode": "Réada-Cronin.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Healthcare Infrastructure Provision",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_272",
-        "debateSectionId": "dbsect_272",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_272.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 305,
-      "showAs": "305. Deputy Réada Cronin asked the Minister for Health the status of all approved capital projects at Naas General Hospital; the current stage of each project; the estimated cost; the expected completion date; and if she will make a statement on the matter. [70955/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_305",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Réada Cronin",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08",
-        "memberCode": "Réada-Cronin.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Hospital Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_273",
-        "debateSectionId": "dbsect_273",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_273.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 306,
-      "showAs": "306. Deputy Réada Cronin asked the Minister for Health the current waiting times for gynaecology outpatient appointments and procedures at Naas General Hospital; the measures being taken to improve access to care; and if she will make a statement on the matter. [70957/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_306",
-      "date": "2026-10-07",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-10-07"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ken O'Flynn",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
-        "memberCode": "Ken-O'Flynn.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_274",
         "debateSectionId": "dbsect_274",
         "formats": {
@@ -11504,9 +11504,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 307,
-      "showAs": "307. Deputy Ken O'Flynn asked the Minister for Health further to Parliamentary Question No. 1271 of 16 September 2026, whether her Department or the HSE has carried out an assessment of the impact of reduced international recruitment on nursing and midwifery vacancy rates and on compliance with the framework for safe nurse staffing and skills mix; if not, the reason; the current nursing and midwifery vacancy rate in each HSE health region; and if she will make a statement on the matter. [70906/26]",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_307",
+      "questionNumber": 293,
+      "showAs": "293. Deputy Naoise Ó Cearúil asked the Minister for Health whether consideration is being given to increasing the level of dedicated funding available for women's health research beyond the €1 million allocated in each of 2026 and 2027; and whether any review of future funding requirements is planned. [70798/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_293",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -11544,6 +11544,566 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 294,
+      "showAs": "294. Deputy Ken O'Flynn asked the Minister for Health further to Parliamentary Question No. 397 of 17 September 2026, the approved pay budget for public health nursing in the HSE South West region for 2025 and 2026; and the number of public health nurses employed in the Cork north and east areas at the end of each of those years. [70914/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_294",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Waiting Lists",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_276",
+        "debateSectionId": "dbsect_276",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_276.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 295,
+      "showAs": "295. Deputy Ken O'Flynn asked the Minister for Health the reasons for the disparity in speech and language therapy waiting times between the Cork north and east areas and the Cork south and west areas, including the number of speech and language therapists in whole-time equivalent terms in each area at the end of August 2026; and if she will make a statement on the matter. [70913/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_295",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Pa Daly",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Pa-Daly.D.2020-02-08",
+        "memberCode": "Pa-Daly.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_277",
+        "debateSectionId": "dbsect_277",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_277.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 296,
+      "showAs": "296. Deputy Pa Daly asked the Minister for Health the contingency arrangements that are available where a child with complex medical needs has been allocated HSE-funded home nursing hours but the contracted provider is unable to deliver those hours; and if an alternative provider or other arrangement can be put in place in the case of a child (details supplied) who has experienced a substantial ongoing shortfall in their allocated nursing care. [70930/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_296",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Mairéad Farrell",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08",
+        "memberCode": "Mairéad-Farrell.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Medicinal Products",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_278",
+        "debateSectionId": "dbsect_278",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_278.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 297,
+      "showAs": "297. Deputy Mairéad Farrell asked the Minister for Health the action the HSE and the HPRA are taking on the current supply shortage of budesonide orodispersible tablets in the State. [70849/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_297",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Mairéad Farrell",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08",
+        "memberCode": "Mairéad-Farrell.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Medicinal Products",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_279",
+        "debateSectionId": "dbsect_279",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_279.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 298,
+      "showAs": "298. Deputy Mairéad Farrell asked the Minister for Health the status of the HSE's assessment of dupilumab for eosinophilic oesophagitis; and the expected date of a decision. [70850/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_298",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Claire Kerrane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Claire-Kerrane.D.2020-02-08",
+        "memberCode": "Claire-Kerrane.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_280",
+        "debateSectionId": "dbsect_280",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_280.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 299,
+      "showAs": "299. Deputy Claire Kerrane asked the Minister for Health the reason a critical post (details supplied) remains unfilled four years after it was vacated despite long waiting lists and levels of need within the immediate community the service serves; the efforts made to fill this post since; and to provide immediate funding to fill this post immediately and make every effort to do so urgently. [70847/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_299",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Carol Nolan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Carol-Nolan.D.2016-10-03",
+        "memberCode": "Carol-Nolan.D.2016-10-03"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_281",
+        "debateSectionId": "dbsect_281",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_281.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 300,
+      "showAs": "300. Deputy Carol Nolan asked the Minister for Health whether internal audits have examined qualification fraud risks in HSE recruitment since 2020. [70868/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_300",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Carol Nolan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Carol-Nolan.D.2016-10-03",
+        "memberCode": "Carol-Nolan.D.2016-10-03"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_282",
+        "debateSectionId": "dbsect_282",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_282.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 301,
+      "showAs": "301. Deputy Carol Nolan asked the Minister for Health the number of recruitment applications rejected due to false, altered or unverifiable academic qualifications in each year since 2020. [70869/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_301",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "David Cullinane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
+        "memberCode": "David-Cullinane.S.2011-05-25"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Hospital Waiting Lists",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_283",
+        "debateSectionId": "dbsect_283",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_283.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 302,
+      "showAs": "302. Deputy David Cullinane asked the Minister for Health the number of hospital-initiated scheduled care cancellations by month in the year to date, by hospital, appointment or procedure type and reason, in tabular form. [70873/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_302",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "David Cullinane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
+        "memberCode": "David-Cullinane.S.2011-05-25"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Cancer Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_284",
+        "debateSectionId": "dbsect_284",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_284.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 303,
+      "showAs": "303. Deputy David Cullinane asked the Minister for Health the compliance rate with each key performance indicator for cancer diagnosis and treatment, nationally and by designated cancer centre, for the year to date, by treatment modality, in tabular form; the number of patients treated; the number and percentage treated within and outside the relevant target timeframe; and the median and longest wait timeframes. [70872/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_303",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Réada Cronin",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08",
+        "memberCode": "Réada-Cronin.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Hospital Facilities",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_285",
+        "debateSectionId": "dbsect_285",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_285.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 304,
+      "showAs": "304. Deputy Réada Cronin asked the Minister for Health whether an expansion of theatre capacity is planned at Naas General Hospital; and if she will make a statement on the matter. [70956/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_304",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Réada Cronin",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08",
+        "memberCode": "Réada-Cronin.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Healthcare Infrastructure Provision",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_286",
+        "debateSectionId": "dbsect_286",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_286.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 305,
+      "showAs": "305. Deputy Réada Cronin asked the Minister for Health the status of all approved capital projects at Naas General Hospital; the current stage of each project; the estimated cost; the expected completion date; and if she will make a statement on the matter. [70955/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_305",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Réada Cronin",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Réada-Cronin.D.2020-02-08",
+        "memberCode": "Réada-Cronin.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Hospital Waiting Lists",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_287",
+        "debateSectionId": "dbsect_287",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_287.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 306,
+      "showAs": "306. Deputy Réada Cronin asked the Minister for Health the current waiting times for gynaecology outpatient appointments and procedures at Naas General Hospital; the measures being taken to improve access to care; and if she will make a statement on the matter. [70957/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_306",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_288",
+        "debateSectionId": "dbsect_288",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_288.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 307,
+      "showAs": "307. Deputy Ken O'Flynn asked the Minister for Health further to Parliamentary Question No. 1271 of 16 September 2026, whether her Department or the HSE has carried out an assessment of the impact of reduced international recruitment on nursing and midwifery vacancy rates and on compliance with the framework for safe nurse staffing and skills mix; if not, the reason; the current nursing and midwifery vacancy rate in each HSE health region; and if she will make a statement on the matter. [70906/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_307",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ken O'Flynn",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ken-O'Flynn.D.2024-11-29",
+        "memberCode": "Ken-O'Flynn.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_289",
+        "debateSectionId": "dbsect_289",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_289.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 308,
       "showAs": "308. Deputy Ken O'Flynn asked the Minister for Health further to Parliamentary Question No. 1271 of 16 September 2026, of the increase of 2,214 nursing and midwifery WTEs from December 2024 to July 2026 cited in the reply, the number who trained in Ireland and the number who trained abroad; and if a statement will be made on the matter. [70907/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_308",
@@ -11574,11 +12134,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_276",
-        "debateSectionId": "dbsect_276",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_290",
+        "debateSectionId": "dbsect_290",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_276.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_290.xml"
           },
           "pdf": null
         }
@@ -11614,11 +12174,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_277",
-        "debateSectionId": "dbsect_277",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_291",
+        "debateSectionId": "dbsect_291",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_277.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_291.xml"
           },
           "pdf": null
         }
@@ -11654,11 +12214,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_278",
-        "debateSectionId": "dbsect_278",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_292",
+        "debateSectionId": "dbsect_292",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_278.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_292.xml"
           },
           "pdf": null
         }
@@ -11694,11 +12254,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_279",
-        "debateSectionId": "dbsect_279",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_293",
+        "debateSectionId": "dbsect_293",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_279.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_293.xml"
           },
           "pdf": null
         }
@@ -11734,11 +12294,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Funding",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_280",
-        "debateSectionId": "dbsect_280",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_294",
+        "debateSectionId": "dbsect_294",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_280.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_294.xml"
           },
           "pdf": null
         }
@@ -11774,11 +12334,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Overcrowding",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_281",
-        "debateSectionId": "dbsect_281",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_295",
+        "debateSectionId": "dbsect_295",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_281.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_295.xml"
           },
           "pdf": null
         }
@@ -11814,11 +12374,11 @@
       },
       "debateSection": {
         "showAs": "Emergency Departments",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_282",
-        "debateSectionId": "dbsect_282",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_296",
+        "debateSectionId": "dbsect_296",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_282.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_296.xml"
           },
           "pdf": null
         }
@@ -11854,11 +12414,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_284",
-        "debateSectionId": "dbsect_284",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_298",
+        "debateSectionId": "dbsect_298",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_284.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_298.xml"
           },
           "pdf": null
         }
@@ -11894,11 +12454,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_285",
-        "debateSectionId": "dbsect_285",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_299",
+        "debateSectionId": "dbsect_299",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_285.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_299.xml"
           },
           "pdf": null
         }
@@ -11934,11 +12494,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_286",
-        "debateSectionId": "dbsect_286",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_300",
+        "debateSectionId": "dbsect_300",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_286.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_300.xml"
           },
           "pdf": null
         }
@@ -11974,11 +12534,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_287",
-        "debateSectionId": "dbsect_287",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_301",
+        "debateSectionId": "dbsect_301",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_287.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_301.xml"
           },
           "pdf": null
         }
@@ -12014,11 +12574,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_288",
-        "debateSectionId": "dbsect_288",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_302",
+        "debateSectionId": "dbsect_302",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_288.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_302.xml"
           },
           "pdf": null
         }
@@ -12054,11 +12614,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Waiting Lists",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_289",
-        "debateSectionId": "dbsect_289",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_303",
+        "debateSectionId": "dbsect_303",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_289.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_303.xml"
           },
           "pdf": null
         }
@@ -12094,11 +12654,11 @@
       },
       "debateSection": {
         "showAs": "Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_290",
-        "debateSectionId": "dbsect_290",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_304",
+        "debateSectionId": "dbsect_304",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_290.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_304.xml"
           },
           "pdf": null
         }
@@ -12107,6 +12667,86 @@
       "questionNumber": 322,
       "showAs": "322. Deputy Mairéad Farrell asked the Minister for Health whether the free HRT Scheme will be extended to cover hormone replacement therapy for patients with congenital or permanent endocrine conditions, including testosterone replacement for Klinefelter syndrome. [70851/26]",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_322",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Mairéad Farrell",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Mairéad-Farrell.D.2020-02-08",
+        "memberCode": "Mairéad-Farrell.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Service Executive",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_305",
+        "debateSectionId": "dbsect_305",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_305.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 323,
+      "showAs": "323. Deputy Mairéad Farrell asked the Minister for Health the current status of the HSE's full health technology assessment (details supplied); the reason no outcome has been published in over two years; and the expected date of a reimbursement decision. [70848/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_323",
+      "date": "2026-10-07",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-10-07"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Barry Heneghan",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Barry-Heneghan.D.2024-11-29",
+        "memberCode": "Barry-Heneghan.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_306",
+        "debateSectionId": "dbsect_306",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_306.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 324,
+      "showAs": "324. Deputy Barry Heneghan asked the Minister for Health the current average waiting times for counselling services, primary care psychology services and psychiatric assessment services, broken down by CHO area; the interim supports available to persons awaiting these services; the procedures in place where a person’s mental health deteriorates while on a waiting list, including whether they can be reassessed and prioritised on the basis of increased clinical need; and the measures being taken to reduce waiting times. [71038/26]",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-10-07/pq_324",
       "date": "2026-10-07",
       "house": {
         "showAs": "34th Dáil",
@@ -12134,11 +12774,11 @@
       },
       "debateSection": {
         "showAs": "Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_291",
-        "debateSectionId": "dbsect_291",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_307",
+        "debateSectionId": "dbsect_307",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_291.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_307.xml"
           },
           "pdf": null
         }
@@ -12174,11 +12814,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Facilities",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_292",
-        "debateSectionId": "dbsect_292",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_308",
+        "debateSectionId": "dbsect_308",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_292.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_308.xml"
           },
           "pdf": null
         }
@@ -12214,11 +12854,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_293",
-        "debateSectionId": "dbsect_293",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_309",
+        "debateSectionId": "dbsect_309",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_293.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_309.xml"
           },
           "pdf": null
         }
@@ -12254,11 +12894,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_294",
-        "debateSectionId": "dbsect_294",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_310",
+        "debateSectionId": "dbsect_310",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_294.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_310.xml"
           },
           "pdf": null
         }
@@ -12294,11 +12934,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_295",
-        "debateSectionId": "dbsect_295",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_311",
+        "debateSectionId": "dbsect_311",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_295.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_311.xml"
           },
           "pdf": null
         }
@@ -12334,11 +12974,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_296",
-        "debateSectionId": "dbsect_296",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_312",
+        "debateSectionId": "dbsect_312",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_296.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_312.xml"
           },
           "pdf": null
         }
@@ -12374,11 +13014,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_297",
-        "debateSectionId": "dbsect_297",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_313",
+        "debateSectionId": "dbsect_313",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_297.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_313.xml"
           },
           "pdf": null
         }
@@ -12414,11 +13054,11 @@
       },
       "debateSection": {
         "showAs": "Vaccination Programme",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_298",
-        "debateSectionId": "dbsect_298",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_314",
+        "debateSectionId": "dbsect_314",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_298.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_314.xml"
           },
           "pdf": null
         }
@@ -12454,11 +13094,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_293",
-        "debateSectionId": "dbsect_293",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_309",
+        "debateSectionId": "dbsect_309",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_293.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_309.xml"
           },
           "pdf": null
         }
@@ -12494,11 +13134,11 @@
       },
       "debateSection": {
         "showAs": "Third Level Admissions",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_299",
-        "debateSectionId": "dbsect_299",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_315",
+        "debateSectionId": "dbsect_315",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_299.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_315.xml"
           },
           "pdf": null
         }
@@ -12534,11 +13174,11 @@
       },
       "debateSection": {
         "showAs": "Third Level Costs",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_300",
-        "debateSectionId": "dbsect_300",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_316",
+        "debateSectionId": "dbsect_316",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_300.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_316.xml"
           },
           "pdf": null
         }
@@ -12574,11 +13214,11 @@
       },
       "debateSection": {
         "showAs": "Student Visas",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_301",
-        "debateSectionId": "dbsect_301",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_317",
+        "debateSectionId": "dbsect_317",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_301.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_317.xml"
           },
           "pdf": null
         }
@@ -12614,11 +13254,11 @@
       },
       "debateSection": {
         "showAs": "Third Level Examinations",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_302",
-        "debateSectionId": "dbsect_302",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_318",
+        "debateSectionId": "dbsect_318",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_302.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_318.xml"
           },
           "pdf": null
         }
@@ -12654,11 +13294,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Correspondence",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_304",
-        "debateSectionId": "dbsect_304",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_320",
+        "debateSectionId": "dbsect_320",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_304.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_320.xml"
           },
           "pdf": null
         }
@@ -12694,11 +13334,11 @@
       },
       "debateSection": {
         "showAs": "Third Level Fees",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_305",
-        "debateSectionId": "dbsect_305",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_321",
+        "debateSectionId": "dbsect_321",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_305.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_321.xml"
           },
           "pdf": null
         }
@@ -12734,11 +13374,11 @@
       },
       "debateSection": {
         "showAs": "Men's Sheds",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_306",
-        "debateSectionId": "dbsect_306",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/dbsect_322",
+        "debateSectionId": "dbsect_322",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_306.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-10-07/writtens/mul@/dbsect_322.xml"
           },
           "pdf": null
         }

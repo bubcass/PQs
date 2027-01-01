@@ -4082,7 +4082,7 @@
   {
     "question": {
       "by": {
-        "showAs": "Conor D McGuinness",
+        "showAs": "Conor D. McGuinness",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Conor-D-McGuinness.D.2024-11-29",
         "memberCode": "Conor-D-McGuinness.D.2024-11-29"
       },
@@ -7962,7 +7962,7 @@
   {
     "question": {
       "by": {
-        "showAs": "Conor D McGuinness",
+        "showAs": "Conor D. McGuinness",
         "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Conor-D-McGuinness.D.2024-11-29",
         "memberCode": "Conor-D-McGuinness.D.2024-11-29"
       },
@@ -17454,86 +17454,6 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_426",
-        "debateSectionId": "dbsect_426",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_426.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 437,
-      "showAs": " 437. Deputy Sorca Clarke asked the Minister for Health the current number of mental health crisis response services, including crisis resolution teams, crisis cafés, crisis houses and emergency department liaison services, by health region; the additional services planned under existing policy commitments; and the estimated full-year cost of extending such services to provide nationwide 24/7 coverage. [48503/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_437",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Sorca Clarke",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Sorca-Clarke.D.2020-02-08",
-        "memberCode": "Sorca-Clarke.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_426",
-        "debateSectionId": "dbsect_426",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_426.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 438,
-      "showAs": " 438. Deputy Sorca Clarke asked the Minister for Health the estimated annual cost of providing enhanced mental health aftercare and follow-up supports for persons presenting following self-harm, suicidal crisis or discharge from acute mental health services; the current level of expenditure on such services; and the additional funding required to ensure timely follow-up and continuity of care in all health regions. [48504/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_438",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Sorca Clarke",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Sorca-Clarke.D.2020-02-08",
-        "memberCode": "Sorca-Clarke.D.2020-02-08"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Mental Health Services",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_427",
         "debateSectionId": "dbsect_427",
         "formats": {
@@ -17544,9 +17464,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 439,
-      "showAs": " 439. Deputy Sorca Clarke asked the Minister for Health the number of approved mental health posts currently vacant, by discipline. [48505/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_439",
+      "questionNumber": 437,
+      "showAs": " 437. Deputy Sorca Clarke asked the Minister for Health the current number of mental health crisis response services, including crisis resolution teams, crisis cafés, crisis houses and emergency department liaison services, by health region; the additional services planned under existing policy commitments; and the estimated full-year cost of extending such services to provide nationwide 24/7 coverage. [48503/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_437",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -17584,9 +17504,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 440,
-      "showAs": " 440. Deputy Sorca Clarke asked the Minister for Health the number of additional whole-time equivalent staff required to bring all community mental health teams to recommended staffing levels. [48506/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_440",
+      "questionNumber": 438,
+      "showAs": " 438. Deputy Sorca Clarke asked the Minister for Health the estimated annual cost of providing enhanced mental health aftercare and follow-up supports for persons presenting following self-harm, suicidal crisis or discharge from acute mental health services; the current level of expenditure on such services; and the additional funding required to ensure timely follow-up and continuity of care in all health regions. [48504/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_438",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -17619,6 +17539,86 @@
         "formats": {
           "xml": {
             "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_429.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 439,
+      "showAs": " 439. Deputy Sorca Clarke asked the Minister for Health the number of approved mental health posts currently vacant, by discipline. [48505/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_439",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Sorca Clarke",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Sorca-Clarke.D.2020-02-08",
+        "memberCode": "Sorca-Clarke.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_430",
+        "debateSectionId": "dbsect_430",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_430.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 440,
+      "showAs": " 440. Deputy Sorca Clarke asked the Minister for Health the number of additional whole-time equivalent staff required to bring all community mental health teams to recommended staffing levels. [48506/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_440",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Sorca Clarke",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Sorca-Clarke.D.2020-02-08",
+        "memberCode": "Sorca-Clarke.D.2020-02-08"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_431",
+        "debateSectionId": "dbsect_431",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_431.xml"
           },
           "pdf": null
         }
@@ -17654,11 +17654,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_429",
-        "debateSectionId": "dbsect_429",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_426",
+        "debateSectionId": "dbsect_426",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_429.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_426.xml"
           },
           "pdf": null
         }
@@ -17694,11 +17694,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_429",
-        "debateSectionId": "dbsect_429",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_432",
+        "debateSectionId": "dbsect_432",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_429.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_432.xml"
           },
           "pdf": null
         }
@@ -17734,11 +17734,11 @@
       },
       "debateSection": {
         "showAs": "Beef Sector",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_430",
-        "debateSectionId": "dbsect_430",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
+        "debateSectionId": "dbsect_433",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_430.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
           },
           "pdf": null
         }
@@ -17774,11 +17774,11 @@
       },
       "debateSection": {
         "showAs": "Beef Sector",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_431",
-        "debateSectionId": "dbsect_431",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_434",
+        "debateSectionId": "dbsect_434",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_431.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_434.xml"
           },
           "pdf": null
         }
@@ -17814,126 +17814,6 @@
       },
       "debateSection": {
         "showAs": "Beef Sector",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_432",
-        "debateSectionId": "dbsect_432",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_432.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 446,
-      "showAs": " 446. Deputy Michael Fitzmaurice asked the Minister for Health the measures her Department are taking to ensure that the beef being imported from Mercosur countries are not containing any type of chemical preservative to their fresh meat which, achieves an extended shelf life, leading to negative health impacts; and if she will make a statement on the matter. [48512/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_446",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Fitzmaurice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
-        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 447,
-      "showAs": " 447. Deputy Michael Fitzmaurice asked the Minister for Health whether implementation of the Diabetes Policy and Services Review: A strategy for Better Care Diabetes Strategy has been identified as a Ministerial priority within the HSE National Service Plan and Estimates process for 2027; if new funding will be provided in Budget 2027 to support the implementation of National Diabetes strategy; and if she will make a statement on the matter. [48515/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_447",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Fitzmaurice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
-        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_434",
-        "debateSectionId": "dbsect_434",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_434.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 448,
-      "showAs": " 448. Deputy Michael Fitzmaurice asked the Minister for Health if funding will become available for a dietitian for people living with type 1 diabetes in Roscommon Hospital; if not, the reason; and if she will make a statement on the matter. [48516/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_448",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Fitzmaurice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
-        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_435",
         "debateSectionId": "dbsect_435",
         "formats": {
@@ -17944,129 +17824,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 449,
-      "showAs": " 449. Deputy Michael Fitzmaurice asked the Minister for Health if funding will become available for a dietitian for people living with type 1 diabetes in Portiuncula Hospital; if not, the reason; and if she will make a statement on the matter. [48517/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_449",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Fitzmaurice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
-        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_434",
-        "debateSectionId": "dbsect_434",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_434.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 450,
-      "showAs": " 450. Deputy Michael Fitzmaurice asked the Minister for Health the number of people from Roscommon/Portiuncula catchment area who are attending elsewhere for treatment for type 1 diabetes; and if she will make a statement on the matter. [48518/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_450",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Fitzmaurice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
-        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_434",
-        "debateSectionId": "dbsect_434",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_434.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 451,
-      "showAs": " 451. Deputy Michael Fitzmaurice asked the Minister for Health the number of people from the Roscommon/Portiuncula catchment area who are attending Castlebar/Sligo/Galway for treatment for type 1 diabetes; and if she will make a statement on the matter. [48519/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_451",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Fitzmaurice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
-        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 452,
-      "showAs": " 452. Deputy Michael Fitzmaurice asked the Minister for Health if additional funding will be made available for the new posts identified in the recently published, National Diabetes Strategy; and if she will make a statement on the matter. [48520/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_452",
+      "questionNumber": 446,
+      "showAs": " 446. Deputy Michael Fitzmaurice asked the Minister for Health the measures her Department are taking to ensure that the beef being imported from Mercosur countries are not containing any type of chemical preservative to their fresh meat which, achieves an extended shelf life, leading to negative health impacts; and if she will make a statement on the matter. [48512/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_446",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -18104,6 +17864,246 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 447,
+      "showAs": " 447. Deputy Michael Fitzmaurice asked the Minister for Health whether implementation of the Diabetes Policy and Services Review: A strategy for Better Care Diabetes Strategy has been identified as a Ministerial priority within the HSE National Service Plan and Estimates process for 2027; if new funding will be provided in Budget 2027 to support the implementation of National Diabetes strategy; and if she will make a statement on the matter. [48515/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_447",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Fitzmaurice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
+        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_437",
+        "debateSectionId": "dbsect_437",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_437.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 448,
+      "showAs": " 448. Deputy Michael Fitzmaurice asked the Minister for Health if funding will become available for a dietitian for people living with type 1 diabetes in Roscommon Hospital; if not, the reason; and if she will make a statement on the matter. [48516/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_448",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Fitzmaurice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
+        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_438",
+        "debateSectionId": "dbsect_438",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_438.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 449,
+      "showAs": " 449. Deputy Michael Fitzmaurice asked the Minister for Health if funding will become available for a dietitian for people living with type 1 diabetes in Portiuncula Hospital; if not, the reason; and if she will make a statement on the matter. [48517/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_449",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Fitzmaurice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
+        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_437",
+        "debateSectionId": "dbsect_437",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_437.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 450,
+      "showAs": " 450. Deputy Michael Fitzmaurice asked the Minister for Health the number of people from Roscommon/Portiuncula catchment area who are attending elsewhere for treatment for type 1 diabetes; and if she will make a statement on the matter. [48518/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_450",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Fitzmaurice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
+        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services Staff",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_437",
+        "debateSectionId": "dbsect_437",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_437.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 451,
+      "showAs": " 451. Deputy Michael Fitzmaurice asked the Minister for Health the number of people from the Roscommon/Portiuncula catchment area who are attending Castlebar/Sligo/Galway for treatment for type 1 diabetes; and if she will make a statement on the matter. [48519/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_451",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Fitzmaurice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
+        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Strategies",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 452,
+      "showAs": " 452. Deputy Michael Fitzmaurice asked the Minister for Health if additional funding will be made available for the new posts identified in the recently published, National Diabetes Strategy; and if she will make a statement on the matter. [48520/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_452",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Fitzmaurice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Fitzmaurice.D.2014-10-10",
+        "memberCode": "Michael-Fitzmaurice.D.2014-10-10"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Strategies",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_439",
+        "debateSectionId": "dbsect_439",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_439.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 453,
       "showAs": " 453. Deputy Michael Fitzmaurice asked the Minister for Health following on from the recently published, National Diabetes Strategy, when she will ensure that all individuals with all types of diabetes, including more complex cases such as those who have had a pancreatectomy, will be catered for under the HSE; and if she will make a statement on the matter. [48521/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_453",
@@ -18134,11 +18134,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_438",
-        "debateSectionId": "dbsect_438",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_428",
+        "debateSectionId": "dbsect_428",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_438.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_428.xml"
           },
           "pdf": null
         }
@@ -18174,11 +18174,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_439",
-        "debateSectionId": "dbsect_439",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_441",
+        "debateSectionId": "dbsect_441",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_439.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_441.xml"
           },
           "pdf": null
         }
@@ -18214,11 +18214,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_440",
-        "debateSectionId": "dbsect_440",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_427",
+        "debateSectionId": "dbsect_427",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_440.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_427.xml"
           },
           "pdf": null
         }
@@ -18254,11 +18254,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_440",
-        "debateSectionId": "dbsect_440",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_442",
+        "debateSectionId": "dbsect_442",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_440.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_442.xml"
           },
           "pdf": null
         }
@@ -18294,11 +18294,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_440",
-        "debateSectionId": "dbsect_440",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_427",
+        "debateSectionId": "dbsect_427",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_440.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_427.xml"
           },
           "pdf": null
         }
@@ -18334,11 +18334,11 @@
       },
       "debateSection": {
         "showAs": "General Practitioner Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_441",
-        "debateSectionId": "dbsect_441",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_443",
+        "debateSectionId": "dbsect_443",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_441.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_443.xml"
           },
           "pdf": null
         }
@@ -18374,11 +18374,11 @@
       },
       "debateSection": {
         "showAs": "General Practitioner Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_441",
-        "debateSectionId": "dbsect_441",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_443",
+        "debateSectionId": "dbsect_443",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_441.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_443.xml"
           },
           "pdf": null
         }
@@ -18414,11 +18414,11 @@
       },
       "debateSection": {
         "showAs": "General Practitioner Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_441",
-        "debateSectionId": "dbsect_441",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_443",
+        "debateSectionId": "dbsect_443",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_441.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_443.xml"
           },
           "pdf": null
         }
@@ -18454,11 +18454,11 @@
       },
       "debateSection": {
         "showAs": "General Practitioner Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_442",
-        "debateSectionId": "dbsect_442",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_444",
+        "debateSectionId": "dbsect_444",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_442.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_444.xml"
           },
           "pdf": null
         }
@@ -18494,11 +18494,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -18534,11 +18534,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -18574,11 +18574,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -18614,11 +18614,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_443",
-        "debateSectionId": "dbsect_443",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_445",
+        "debateSectionId": "dbsect_445",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_443.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_445.xml"
           },
           "pdf": null
         }
@@ -18654,11 +18654,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_444",
-        "debateSectionId": "dbsect_444",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_446",
+        "debateSectionId": "dbsect_446",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_444.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_446.xml"
           },
           "pdf": null
         }
@@ -18694,11 +18694,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_445",
-        "debateSectionId": "dbsect_445",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_447",
+        "debateSectionId": "dbsect_447",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_445.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_447.xml"
           },
           "pdf": null
         }
@@ -18734,206 +18734,6 @@
       },
       "debateSection": {
         "showAs": "Community Care",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_446",
-        "debateSectionId": "dbsect_446",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_446.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 469,
-      "showAs": " 469. Deputy Ryan O'Meara asked the Minister for Health the steps being taken to establish a community neuro-rehabilitation team within the south-east region; and if she will make a statement on the matter. [48543/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_469",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ryan O'Meara",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29",
-        "memberCode": "Ryan-O'Meara.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_447",
-        "debateSectionId": "dbsect_447",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_447.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 470,
-      "showAs": " 470. Deputy Ryan O'Meara asked the Minister for Health for an update on development of managed clinical rehabilitation networks across the country; and if she will make a statement on the matter. [48547/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_470",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Timmy Dooley",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Timmy-Dooley.S.2002-09-12",
-        "memberCode": "Timmy-Dooley.S.2002-09-12"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 471,
-      "showAs": " 471. Deputy Timmy Dooley asked the Minister for Health if funding will be provided for regional diabetes clinical leads to ensure consistent and accountable delivery of the “Diabetes Policy and Services Review: A Strategy for Better Care” across all six regional health , in line with national standards and models of care; and if she will make a statement on the matter. [48559/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_471",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Timmy Dooley",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Timmy-Dooley.S.2002-09-12",
-        "memberCode": "Timmy-Dooley.S.2002-09-12"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 472,
-      "showAs": " 472. Deputy Timmy Dooley asked the Minister for Health if she will make a commitment to providing sustained, ring-fenced, multiannual funding to ensure full implementation of the “Diabetes Policy and Services Review: A Strategy for Better Care” report; if she will establish a national diabetes office to oversee implementation of the strategy; and if she will make a statement on the matter. [48560/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_472",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Timmy Dooley",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Timmy-Dooley.S.2002-09-12",
-        "memberCode": "Timmy-Dooley.S.2002-09-12"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 473,
-      "showAs": " 473. Deputy Timmy Dooley asked the Minister for Health whether implementation of the “Diabetes Policy and Services Review: A strategy for Better Care” has been identified as a Ministerial priority within the HSE National Service Plan and Estimates process for 2027; if new funding will be provided in the upcoming Budget to support the implementation of the strategy; and if she will make a statement on the matter. [48561/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_473",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Ryan O'Meara",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29",
-        "memberCode": "Ryan-O'Meara.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_448",
         "debateSectionId": "dbsect_448",
         "formats": {
@@ -18944,9 +18744,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 474,
-      "showAs": " 474. Deputy Ryan O'Meara asked the Minister for Health if the HSE have collated data on the number of individuals living in the south-east health region who have been referred outside the health region for specialist neurological services; if this data has been used to assess demand for regional services; and if she will make a statement on the matter. [48566/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_474",
+      "questionNumber": 469,
+      "showAs": " 469. Deputy Ryan O'Meara asked the Minister for Health the steps being taken to establish a community neuro-rehabilitation team within the south-east region; and if she will make a statement on the matter. [48543/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_469",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -18984,9 +18784,129 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 475,
-      "showAs": " 475. Deputy Ryan O'Meara asked the Minister for Health to provide a breakdown of the number of patients located in south-east health region who have been referred outside the health region for neurological services for the past five years, by county origin and year; and if she will make a statement on the matter. [48567/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_475",
+      "questionNumber": 470,
+      "showAs": " 470. Deputy Ryan O'Meara asked the Minister for Health for an update on development of managed clinical rehabilitation networks across the country; and if she will make a statement on the matter. [48547/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_470",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Timmy Dooley",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Timmy-Dooley.S.2002-09-12",
+        "memberCode": "Timmy-Dooley.S.2002-09-12"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Strategies",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 471,
+      "showAs": " 471. Deputy Timmy Dooley asked the Minister for Health if funding will be provided for regional diabetes clinical leads to ensure consistent and accountable delivery of the “Diabetes Policy and Services Review: A Strategy for Better Care” across all six regional health , in line with national standards and models of care; and if she will make a statement on the matter. [48559/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_471",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Timmy Dooley",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Timmy-Dooley.S.2002-09-12",
+        "memberCode": "Timmy-Dooley.S.2002-09-12"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Strategies",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 472,
+      "showAs": " 472. Deputy Timmy Dooley asked the Minister for Health if she will make a commitment to providing sustained, ring-fenced, multiannual funding to ensure full implementation of the “Diabetes Policy and Services Review: A Strategy for Better Care” report; if she will establish a national diabetes office to oversee implementation of the strategy; and if she will make a statement on the matter. [48560/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_472",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Timmy Dooley",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Timmy-Dooley.S.2002-09-12",
+        "memberCode": "Timmy-Dooley.S.2002-09-12"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Strategies",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 473,
+      "showAs": " 473. Deputy Timmy Dooley asked the Minister for Health whether implementation of the “Diabetes Policy and Services Review: A strategy for Better Care” has been identified as a Ministerial priority within the HSE National Service Plan and Estimates process for 2027; if new funding will be provided in the upcoming Budget to support the implementation of the strategy; and if she will make a statement on the matter. [48561/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_473",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -19024,6 +18944,86 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 474,
+      "showAs": " 474. Deputy Ryan O'Meara asked the Minister for Health if the HSE have collated data on the number of individuals living in the south-east health region who have been referred outside the health region for specialist neurological services; if this data has been used to assess demand for regional services; and if she will make a statement on the matter. [48566/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_474",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ryan O'Meara",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29",
+        "memberCode": "Ryan-O'Meara.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_451",
+        "debateSectionId": "dbsect_451",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_451.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
+      "questionNumber": 475,
+      "showAs": " 475. Deputy Ryan O'Meara asked the Minister for Health to provide a breakdown of the number of patients located in south-east health region who have been referred outside the health region for neurological services for the past five years, by county origin and year; and if she will make a statement on the matter. [48567/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_475",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Ryan O'Meara",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Ryan-O'Meara.D.2024-11-29",
+        "memberCode": "Ryan-O'Meara.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_452",
+        "debateSectionId": "dbsect_452",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_452.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 476,
       "showAs": " 476. Deputy Ryan O'Meara asked the Minister for Health to provide a breakdown of the number of patients located in south-east health region who have been referred outside the health region for neurological services for the past five years, by hospital/service to which they’ve been referred; and if she will make a statement on the matter. [48568/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_476",
@@ -19053,12 +19053,12 @@
         "roleCode": null
       },
       "debateSection": {
-        "showAs": "Suicide Prevention",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_451",
-        "debateSectionId": "dbsect_451",
+        "showAs": "Mental Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_428",
+        "debateSectionId": "dbsect_428",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_451.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_428.xml"
           },
           "pdf": null
         }
@@ -19094,11 +19094,11 @@
       },
       "debateSection": {
         "showAs": "Industrial Relations",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_452",
-        "debateSectionId": "dbsect_452",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_453",
+        "debateSectionId": "dbsect_453",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_452.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_453.xml"
           },
           "pdf": null
         }
@@ -19134,11 +19134,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_453",
-        "debateSectionId": "dbsect_453",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_454",
+        "debateSectionId": "dbsect_454",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_453.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_454.xml"
           },
           "pdf": null
         }
@@ -19174,11 +19174,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_455",
-        "debateSectionId": "dbsect_455",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_456",
+        "debateSectionId": "dbsect_456",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_455.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_456.xml"
           },
           "pdf": null
         }
@@ -19214,11 +19214,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Data",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_456",
-        "debateSectionId": "dbsect_456",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_457",
+        "debateSectionId": "dbsect_457",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_456.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_457.xml"
           },
           "pdf": null
         }
@@ -19254,11 +19254,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Contracts",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_457",
-        "debateSectionId": "dbsect_457",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_458",
+        "debateSectionId": "dbsect_458",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_457.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_458.xml"
           },
           "pdf": null
         }
@@ -19294,11 +19294,11 @@
       },
       "debateSection": {
         "showAs": "Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_458",
-        "debateSectionId": "dbsect_458",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_459",
+        "debateSectionId": "dbsect_459",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_458.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_459.xml"
           },
           "pdf": null
         }
@@ -19334,46 +19334,6 @@
       },
       "debateSection": {
         "showAs": "Care Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_459",
-        "debateSectionId": "dbsect_459",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_459.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 484,
-      "showAs": " 484. Deputy Pádraig Rice asked the Minister for Health the position regarding implementation of the dementia model of care; the status of each of its recommendations; the funding provided to delivery of this model of care in each of the years since its publication; and if she will make a statement on the matter. [48584/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_484",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Pádraig Rice",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Pádraig-Rice.D.2024-11-29",
-        "memberCode": "Pádraig-Rice.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Services",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_460",
         "debateSectionId": "dbsect_460",
         "formats": {
@@ -19384,9 +19344,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 485,
-      "showAs": " 485. Deputy Pádraig Rice asked the Minister for Health to provide a list of all HSE-funded memory clinics in Ireland; and if she will make a statement on the matter. [48585/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_485",
+      "questionNumber": 484,
+      "showAs": " 484. Deputy Pádraig Rice asked the Minister for Health the position regarding implementation of the dementia model of care; the status of each of its recommendations; the funding provided to delivery of this model of care in each of the years since its publication; and if she will make a statement on the matter. [48584/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_484",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -19424,6 +19384,46 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 485,
+      "showAs": " 485. Deputy Pádraig Rice asked the Minister for Health to provide a list of all HSE-funded memory clinics in Ireland; and if she will make a statement on the matter. [48585/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_485",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Pádraig Rice",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Pádraig-Rice.D.2024-11-29",
+        "memberCode": "Pádraig-Rice.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Services",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_462",
+        "debateSectionId": "dbsect_462",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_462.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 486,
       "showAs": " 486. Deputy Pádraig Rice asked the Minister for Health if the dementia model of care recommendation to provide five regional specialist memory clinics (RSMCs) nationally has been delivered; the location of each of the RSMCs; the staff complement by grade in each RSMC; and if she will make a statement on the matter. [48586/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_486",
@@ -19454,46 +19454,6 @@
       },
       "debateSection": {
         "showAs": "Care Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_462",
-        "debateSectionId": "dbsect_462",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_462.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 487,
-      "showAs": " 487. Deputy Pádraig Rice asked the Minister for Health the position regarding the programme for Government commitment to increase ringfenced home care hours and funding for dementia intensive home care packages; the funding and hours provided for dementia specific home care in 2024, 2025 and 2026; and if she will make a statement on the matter. [48587/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_487",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Cahill",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Cahill.D.2024-11-29",
-        "memberCode": "Michael-Cahill.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Dental Services ",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_463",
         "debateSectionId": "dbsect_463",
         "formats": {
@@ -19504,9 +19464,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 488,
-      "showAs": " 488. Deputy Michael Cahill asked the Minister for Health to examine the need for coordination of primary dental care with secondary and tertiary dental care provided through the dental schools and the lack of a specialist clinical lead for dentistry (details supplied); and if she will make a statement on the matter. [48591/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_488",
+      "questionNumber": 487,
+      "showAs": " 487. Deputy Pádraig Rice asked the Minister for Health the position regarding the programme for Government commitment to increase ringfenced home care hours and funding for dementia intensive home care packages; the funding and hours provided for dementia specific home care in 2024, 2025 and 2026; and if she will make a statement on the matter. [48587/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_487",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -19544,9 +19504,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 489,
-      "showAs": " 489. Deputy Michael Cahill asked the Minister for Health to provide a list of sites where hospital sessions for dental treatments are available for special needs patients under general anaesthetic here; the relevant waiting lists for each; the number of patients treated in each unit under general anaesthetic in the past year; and if she will make a statement on the matter. [48593/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_489",
+      "questionNumber": 488,
+      "showAs": " 488. Deputy Michael Cahill asked the Minister for Health to examine the need for coordination of primary dental care with secondary and tertiary dental care provided through the dental schools and the lack of a specialist clinical lead for dentistry (details supplied); and if she will make a statement on the matter. [48591/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_488",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -19584,6 +19544,46 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 489,
+      "showAs": " 489. Deputy Michael Cahill asked the Minister for Health to provide a list of sites where hospital sessions for dental treatments are available for special needs patients under general anaesthetic here; the relevant waiting lists for each; the number of patients treated in each unit under general anaesthetic in the past year; and if she will make a statement on the matter. [48593/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_489",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Cahill",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Cahill.D.2024-11-29",
+        "memberCode": "Michael-Cahill.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Dental Services ",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_466",
+        "debateSectionId": "dbsect_466",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_466.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 490,
       "showAs": " 490. Deputy Michael Cahill asked the Minister for Health in relation to dental hospital waiting lists, the waiting list numbers and waiting times for all specialist services in Dublin and Cork dental schools between oral surgery and oral medicine; the number that are waiting more than six months for assessment; the number that are waiting more than one year, two years, three years, four years and five years or longer; and if she will make a statement on the matter. [48594/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_490",
@@ -19614,46 +19614,6 @@
       },
       "debateSection": {
         "showAs": "Medical Cards",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_466",
-        "debateSectionId": "dbsect_466",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_466.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 491,
-      "showAs": " 491. Deputy Michael Cahill asked the Minister for Health to issue a full medical card to a person (details supplied); and if she will make a statement on the matter. [48595/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_491",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "Michael Cahill",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Cahill.D.2024-11-29",
-        "memberCode": "Michael-Cahill.D.2024-11-29"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Health Strategies",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_467",
         "debateSectionId": "dbsect_467",
         "formats": {
@@ -19664,9 +19624,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 492,
-      "showAs": " 492. Deputy Michael Cahill asked the Minister for Health whether implementation of the Diabetes Policy and Services Review: A strategy for Better Care Diabetes Strategy has been identified as a Ministerial priority within the HSE National Service Plan and Estimates process for 2027; if new funding will be provided in the upcoming budget to support the implementation of National Diabetes strategy; and if she will make a statement on the matter. [48596/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_492",
+      "questionNumber": 491,
+      "showAs": " 491. Deputy Michael Cahill asked the Minister for Health to issue a full medical card to a person (details supplied); and if she will make a statement on the matter. [48595/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_491",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -19704,6 +19664,46 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 492,
+      "showAs": " 492. Deputy Michael Cahill asked the Minister for Health whether implementation of the Diabetes Policy and Services Review: A strategy for Better Care Diabetes Strategy has been identified as a Ministerial priority within the HSE National Service Plan and Estimates process for 2027; if new funding will be provided in the upcoming budget to support the implementation of National Diabetes strategy; and if she will make a statement on the matter. [48596/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_492",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "Michael Cahill",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/Michael-Cahill.D.2024-11-29",
+        "memberCode": "Michael-Cahill.D.2024-11-29"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Health Strategies",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_469",
+        "debateSectionId": "dbsect_469",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_469.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 493,
       "showAs": " 493. Deputy Michael Cahill asked the Minister for Health the specific staffing resource shortages in County Kerry/University Hospital Kerry; if extra funding will be made available for the new posts identified in the National Diabetes Strategy; and if she will make a statement on the matter. [48597/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_493",
@@ -19734,11 +19734,11 @@
       },
       "debateSection": {
         "showAs": "Disease Management",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_469",
-        "debateSectionId": "dbsect_469",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_470",
+        "debateSectionId": "dbsect_470",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_469.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_470.xml"
           },
           "pdf": null
         }
@@ -19774,11 +19774,11 @@
       },
       "debateSection": {
         "showAs": "Abortion Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_470",
-        "debateSectionId": "dbsect_470",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_471",
+        "debateSectionId": "dbsect_471",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_470.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_471.xml"
           },
           "pdf": null
         }
@@ -19814,11 +19814,11 @@
       },
       "debateSection": {
         "showAs": "Social Media",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_471",
-        "debateSectionId": "dbsect_471",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_472",
+        "debateSectionId": "dbsect_472",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_471.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_472.xml"
           },
           "pdf": null
         }
@@ -19854,11 +19854,11 @@
       },
       "debateSection": {
         "showAs": "Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_472",
-        "debateSectionId": "dbsect_472",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_473",
+        "debateSectionId": "dbsect_473",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_472.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_473.xml"
           },
           "pdf": null
         }
@@ -19894,11 +19894,11 @@
       },
       "debateSection": {
         "showAs": "Women's Health",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_473",
-        "debateSectionId": "dbsect_473",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_474",
+        "debateSectionId": "dbsect_474",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_473.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_474.xml"
           },
           "pdf": null
         }
@@ -19934,11 +19934,11 @@
       },
       "debateSection": {
         "showAs": "Disease Management",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_474",
-        "debateSectionId": "dbsect_474",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_475",
+        "debateSectionId": "dbsect_475",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_474.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_475.xml"
           },
           "pdf": null
         }
@@ -19974,11 +19974,11 @@
       },
       "debateSection": {
         "showAs": "Nursing Homes",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_475",
-        "debateSectionId": "dbsect_475",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_476",
+        "debateSectionId": "dbsect_476",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_475.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_476.xml"
           },
           "pdf": null
         }
@@ -20014,46 +20014,6 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_477",
-        "debateSectionId": "dbsect_477",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_477.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 501,
-      "showAs": " 501. Deputy Erin McGreehan asked the Minister for Health her views on the role of innovative medicines, national registries and other key system enablers in informing the development of the next National Cancer Strategy; and if she will make a statement on the matter. [48649/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_501",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "David Cullinane",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
-        "memberCode": "David-Cullinane.S.2011-05-25"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Medical Cards",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_478",
         "debateSectionId": "dbsect_478",
         "formats": {
@@ -20064,9 +20024,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 502,
-      "showAs": " 502. Deputy David Cullinane asked the Minister for Health the estimated cost of raising the medical card basic weekly rate for a married or co-habiting couple to €1,000, €1,250, €1,500, €2,000 and €2,500 and in proportional amounts for the other thresholds; the number of estimated eligible people in each bracket; the number of currently eligible people in the current brackets; and the estimated cost at expected uptake and at 100% uptake, in tabular form. [48651/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_502",
+      "questionNumber": 501,
+      "showAs": " 501. Deputy Erin McGreehan asked the Minister for Health her views on the role of innovative medicines, national registries and other key system enablers in informing the development of the next National Cancer Strategy; and if she will make a statement on the matter. [48649/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_501",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -20104,6 +20064,46 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 502,
+      "showAs": " 502. Deputy David Cullinane asked the Minister for Health the estimated cost of raising the medical card basic weekly rate for a married or co-habiting couple to €1,000, €1,250, €1,500, €2,000 and €2,500 and in proportional amounts for the other thresholds; the number of estimated eligible people in each bracket; the number of currently eligible people in the current brackets; and the estimated cost at expected uptake and at 100% uptake, in tabular form. [48651/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_502",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "David Cullinane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
+        "memberCode": "David-Cullinane.S.2011-05-25"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Medical Cards",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_480",
+        "debateSectionId": "dbsect_480",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_480.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 503,
       "showAs": " 503. Deputy David Cullinane asked the Minister for Health the estimated cost of raising the GP visit card basic weekly rate for a married or co-habiting couple to €1,000, €1,250, €1,500, €2,000 and €2,500 and in proportional amounts for the other thresholds; the number of estimated eligible people in each bracket and the number of currently eligible people in the current brackets; and the estimated cost at expected uptake and at 100% uptake, in tabular form. [48652/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_503",
@@ -20134,11 +20134,11 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_480",
-        "debateSectionId": "dbsect_480",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_481",
+        "debateSectionId": "dbsect_481",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_480.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_481.xml"
           },
           "pdf": null
         }
@@ -20174,11 +20174,11 @@
       },
       "debateSection": {
         "showAs": "Primary Care Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_481",
-        "debateSectionId": "dbsect_481",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_482",
+        "debateSectionId": "dbsect_482",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_481.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_482.xml"
           },
           "pdf": null
         }
@@ -20214,11 +20214,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Reports",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_482",
-        "debateSectionId": "dbsect_482",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_483",
+        "debateSectionId": "dbsect_483",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_482.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_483.xml"
           },
           "pdf": null
         }
@@ -20254,11 +20254,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Facilities",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_483",
-        "debateSectionId": "dbsect_483",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_484",
+        "debateSectionId": "dbsect_484",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_483.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_484.xml"
           },
           "pdf": null
         }
@@ -20294,11 +20294,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Equipment",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_484",
-        "debateSectionId": "dbsect_484",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_485",
+        "debateSectionId": "dbsect_485",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_484.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_485.xml"
           },
           "pdf": null
         }
@@ -20334,11 +20334,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Data",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_485",
-        "debateSectionId": "dbsect_485",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_486",
+        "debateSectionId": "dbsect_486",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_485.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_486.xml"
           },
           "pdf": null
         }
@@ -20374,11 +20374,11 @@
       },
       "debateSection": {
         "showAs": "Ambulance Service",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_486",
-        "debateSectionId": "dbsect_486",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_487",
+        "debateSectionId": "dbsect_487",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_486.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_487.xml"
           },
           "pdf": null
         }
@@ -20414,11 +20414,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Expenditure",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_487",
-        "debateSectionId": "dbsect_487",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_488",
+        "debateSectionId": "dbsect_488",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_487.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_488.xml"
           },
           "pdf": null
         }
@@ -20454,11 +20454,11 @@
       },
       "debateSection": {
         "showAs": "Addiction Treatment Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_488",
-        "debateSectionId": "dbsect_488",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_489",
+        "debateSectionId": "dbsect_489",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_488.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_489.xml"
           },
           "pdf": null
         }
@@ -20494,11 +20494,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Data",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_489",
-        "debateSectionId": "dbsect_489",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_490",
+        "debateSectionId": "dbsect_490",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_489.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_490.xml"
           },
           "pdf": null
         }
@@ -20534,46 +20534,6 @@
       },
       "debateSection": {
         "showAs": "Medicinal Products",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_490",
-        "debateSectionId": "dbsect_490",
-        "formats": {
-          "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_490.xml"
-          },
-          "pdf": null
-        }
-      },
-      "questionType": "written",
-      "questionNumber": 514,
-      "showAs": " 514. Deputy David Cullinane asked the Minister for Health the estimated cost of a 10% uplift in spending on new medicines. [48663/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_514",
-      "date": "2026-06-25",
-      "house": {
-        "showAs": "34th Dáil",
-        "committeeCode": "",
-        "houseCode": "dail",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
-        "chamberType": "house",
-        "houseNo": "34"
-      }
-    },
-    "contextDate": "2026-06-25"
-  },
-  {
-    "question": {
-      "by": {
-        "showAs": "David Cullinane",
-        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
-        "memberCode": "David-Cullinane.S.2011-05-25"
-      },
-      "to": {
-        "showAs": "Health",
-        "uri": null,
-        "roleType": null,
-        "roleCode": null
-      },
-      "debateSection": {
-        "showAs": "Departmental Schemes",
         "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_491",
         "debateSectionId": "dbsect_491",
         "formats": {
@@ -20584,9 +20544,9 @@
         }
       },
       "questionType": "written",
-      "questionNumber": 515,
-      "showAs": " 515. Deputy David Cullinane asked the Minister for Health the estimated cost of making the contraception scheme universal in scope. [48664/26] ",
-      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_515",
+      "questionNumber": 514,
+      "showAs": " 514. Deputy David Cullinane asked the Minister for Health the estimated cost of a 10% uplift in spending on new medicines. [48663/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_514",
       "date": "2026-06-25",
       "house": {
         "showAs": "34th Dáil",
@@ -20624,6 +20584,46 @@
         }
       },
       "questionType": "written",
+      "questionNumber": 515,
+      "showAs": " 515. Deputy David Cullinane asked the Minister for Health the estimated cost of making the contraception scheme universal in scope. [48664/26] ",
+      "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_515",
+      "date": "2026-06-25",
+      "house": {
+        "showAs": "34th Dáil",
+        "committeeCode": "",
+        "houseCode": "dail",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/34",
+        "chamberType": "house",
+        "houseNo": "34"
+      }
+    },
+    "contextDate": "2026-06-25"
+  },
+  {
+    "question": {
+      "by": {
+        "showAs": "David Cullinane",
+        "uri": "https://data.oireachtas.ie/ie/oireachtas/member/id/David-Cullinane.S.2011-05-25",
+        "memberCode": "David-Cullinane.S.2011-05-25"
+      },
+      "to": {
+        "showAs": "Health",
+        "uri": null,
+        "roleType": null,
+        "roleCode": null
+      },
+      "debateSection": {
+        "showAs": "Departmental Schemes",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_493",
+        "debateSectionId": "dbsect_493",
+        "formats": {
+          "xml": {
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_493.xml"
+          },
+          "pdf": null
+        }
+      },
+      "questionType": "written",
       "questionNumber": 516,
       "showAs": " 516. Deputy David Cullinane asked the Minister for Health the estimated cost of doubling and trebling entitlements under public access to IVF. [48665/26] ",
       "uri": "https://data.oireachtas.ie/ie/oireachtas/question/2026-06-25/pq_516",
@@ -20654,11 +20654,11 @@
       },
       "debateSection": {
         "showAs": "Disease Management",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_493",
-        "debateSectionId": "dbsect_493",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_494",
+        "debateSectionId": "dbsect_494",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_493.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_494.xml"
           },
           "pdf": null
         }
@@ -20694,11 +20694,11 @@
       },
       "debateSection": {
         "showAs": "Climate Action Plan",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_494",
-        "debateSectionId": "dbsect_494",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_495",
+        "debateSectionId": "dbsect_495",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_494.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_495.xml"
           },
           "pdf": null
         }
@@ -20734,11 +20734,11 @@
       },
       "debateSection": {
         "showAs": "Primary Care Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_495",
-        "debateSectionId": "dbsect_495",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_496",
+        "debateSectionId": "dbsect_496",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_495.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_496.xml"
           },
           "pdf": null
         }
@@ -20774,11 +20774,11 @@
       },
       "debateSection": {
         "showAs": "Departmental Expenditure",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_496",
-        "debateSectionId": "dbsect_496",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_497",
+        "debateSectionId": "dbsect_497",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_496.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_497.xml"
           },
           "pdf": null
         }
@@ -20814,11 +20814,11 @@
       },
       "debateSection": {
         "showAs": "Hospital Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_497",
-        "debateSectionId": "dbsect_497",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_498",
+        "debateSectionId": "dbsect_498",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_497.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_498.xml"
           },
           "pdf": null
         }
@@ -20854,11 +20854,11 @@
       },
       "debateSection": {
         "showAs": "Health Services Staff",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_498",
-        "debateSectionId": "dbsect_498",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_499",
+        "debateSectionId": "dbsect_499",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_498.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_499.xml"
           },
           "pdf": null
         }
@@ -20894,11 +20894,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_500",
-        "debateSectionId": "dbsect_500",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_501",
+        "debateSectionId": "dbsect_501",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_500.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_501.xml"
           },
           "pdf": null
         }
@@ -20934,11 +20934,11 @@
       },
       "debateSection": {
         "showAs": "Mental Health Services",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_501",
-        "debateSectionId": "dbsect_501",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_502",
+        "debateSectionId": "dbsect_502",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_501.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_502.xml"
           },
           "pdf": null
         }
@@ -21534,11 +21534,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -21614,11 +21614,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -21654,11 +21654,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -21694,11 +21694,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -21854,11 +21854,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
@@ -21894,11 +21894,11 @@
       },
       "debateSection": {
         "showAs": "Health Strategies",
-        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_433",
-        "debateSectionId": "dbsect_433",
+        "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/dbsect_436",
+        "debateSectionId": "dbsect_436",
         "formats": {
           "xml": {
-            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_433.xml"
+            "uri": "https://data.oireachtas.ie/akn/ie/debateRecord/dail/2026-06-25/writtens/mul@/dbsect_436.xml"
           },
           "pdf": null
         }
